@@ -40,7 +40,42 @@ function sockets(io, socket, data, staticData) {
   socket.on('submitAnswer', function(d) {
     data.submitAnswer(d.pollId, d.answer);
     io.to(d.pollId).emit('submittedAnswersUpdate', data.getSubmittedAnswers(d.pollId));
-  }); 
+  });
+  
+  socket.on('createRoom', function () {
+    const room = data.createRoom();
+    socket.emit('roomCreated', { roomCode: room.roomCode });
+  })
+
+  socket.on('joinRoom', function (d) {
+    const room = data.joinRoom(d.roomCode, socket.id, d.nickname);
+    if (room === null) {
+      socket.emit('roomError', { error: 'roomNotFound' });
+      return;
+    }
+    socket.join(room.roomCode);
+    io.to(room.roomCode).emit('roomUpdate', data.getPublicRoom(room.roomCode));
+  });
+
+  socket.on('startRound', function (roomCode) {
+    const room = data.getRoom(roomCode);
+    if (room === null || room.hostPlayerId !== socket.id) {
+      return;
+    }
+    data.startRound(roomCode, staticData);
+    io.to(roomCode).emit('roundStarted', data.getPublicRoom(roomCode));
+  });
+
+  socket.on('submitGuess', function (d) {
+    const result = data.submitGuess(d.roomCode, socket.id, d.x, d.y);
+    if (result === null) {
+      return;
+    }
+    socket.emit('guessRecieved');
+    if (result.everyoneHasGuessed) {
+      io.to(d.roomCode).emit('roundRevealed', data.revealRound(d.roomCode));
+    }
+  });
 }
 
 export { sockets };

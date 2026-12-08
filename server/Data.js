@@ -165,6 +165,19 @@ Data.prototype.getRoom = function(roomCode) {
   return null;
 }
 
+Data.prototype.getPublicRoom = function(roomCode) {
+  const room = this.getRoom(roomCode);
+  if (room === null) {
+    return null;
+  }
+  return {
+    roomCode: room.roomCode,
+    phase: room.phase,
+    hostPlayerId: room.hostPlayerId,
+    players: room.players
+  };
+}
+
 Data.prototype.startRound = function(roomCode, staticData) {
   const room = this.getRoom(roomCode);
   if (room === null) {
