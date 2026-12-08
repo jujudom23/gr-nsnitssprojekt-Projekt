@@ -31,10 +31,11 @@ const router = createRouter({
       component: () => import('../views/ResultView.vue')
     }, 
     {
-      path: '/play/',
+      path: '/play/:id',
       name: 'play',
       component: PlayView
     }
+        
   ]
 })
 

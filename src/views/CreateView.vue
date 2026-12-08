@@ -83,7 +83,7 @@ export default {
     socket.on( "uiLabels", labels => this.uiLabels = labels );
     socket.on( "pollData", data => this.pollData = data );
     socket.on( "participantsUpdate", p => this.pollData.participants = p );
-    socket.on( "startPoll", () => this.$router.push("/poll/" + this.pollId) );
+    socket.on( "startPoll", () => this.$router.push("/play/" + this.pollId) );
     socket.on( "randomCourseQuestion", question => {
       this.question = question.q;
       this.answers = question.a;
