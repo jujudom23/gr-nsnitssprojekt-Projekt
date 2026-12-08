@@ -1,5 +1,7 @@
 <template>
-  <header>
+  <header class="top-bar">
+    <div class="lang-btn" @click="switchLanguage">
+      {{ lang === 'en' ?}}
     <div v-bind:class="['hamburger', {'close': !hideNav}]" 
          v-on:click="toggleNav">
     </div>
