@@ -1,0 +1,2677 @@
+{
+  "TAK2M": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    }
+  },
+  "TAT2M": {
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBI2M": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 785,
+      "totalt_hp": 785
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    }
+  },
+  "TBK2M": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 255,
+      "totalt_hp": 255
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    }
+  },
+  "TBK2M_BIOL": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 215,
+      "totalt_hp": 215
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "3FB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBK2M_DATA": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 230,
+      "totalt_hp": 230
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "3FB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBM1K": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 510,
+      "totalt_hp": 510
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBM1K_BIKG": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 255,
+      "totalt_hp": 255
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBM1K_BIOL": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 510,
+      "totalt_hp": 510
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBT2M": {
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1EL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 120,
+      "totalt_hp": 120
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TBY1Y": {
+    "1FA": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1GV": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 0,
+      "totalt_hp": 15
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1TE": {
+      "obligatoriska_hp": 75,
+      "valbara_hp": 20,
+      "totalt_hp": 95
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TS": {
+      "obligatoriska_hp": 40,
+      "valbara_hp": 5,
+      "totalt_hp": 45
+    },
+    "5KV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TDA2M_BIMA": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TDA2M_DAEN": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 105,
+      "totalt_hp": 105
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    }
+  },
+  "TDA2M_MAST": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 95,
+      "totalt_hp": 95
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    }
+  },
+  "TDV1K": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 70,
+      "totalt_hp": 70
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 95,
+      "totalt_hp": 95
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TDV2M": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 170,
+      "totalt_hp": 170
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 240,
+      "totalt_hp": 240
+    },
+    "1EL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 80,
+      "totalt_hp": 80
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    }
+  },
+  "TDV2M_DATA": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 170,
+      "totalt_hp": 170
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 240,
+      "totalt_hp": 240
+    },
+    "1EL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 80,
+      "totalt_hp": 80
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    }
+  },
+  "TEB2M": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 90,
+      "totalt_hp": 90
+    }
+  },
+  "TEF2M": {
+    "1EL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 115,
+      "totalt_hp": 115
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TEL1Y": {
+    "1EL": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 5,
+      "totalt_hp": 10
+    },
+    "1FA": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 35,
+      "totalt_hp": 40
+    },
+    "1MA": {
+      "obligatoriska_hp": 20,
+      "valbara_hp": 5,
+      "totalt_hp": 25
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 105,
+      "valbara_hp": 45,
+      "totalt_hp": 150
+    }
+  },
+  "TEL2Y": {
+    "1EL": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 35,
+      "totalt_hp": 40
+    },
+    "1FA": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 15,
+      "totalt_hp": 30
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 0,
+      "totalt_hp": 35
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1RT": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 15,
+      "totalt_hp": 20
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 10,
+      "totalt_hp": 20
+    },
+    "1TE": {
+      "obligatoriska_hp": 130,
+      "valbara_hp": 155,
+      "totalt_hp": 285
+    },
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TEO1K": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 155,
+      "totalt_hp": 155
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "2KU": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TES2Y": {
+    "1EL": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 5,
+      "totalt_hp": 15
+    },
+    "1FA": {
+      "obligatoriska_hp": 45,
+      "valbara_hp": 100,
+      "totalt_hp": 145
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 0,
+      "totalt_hp": 35
+    },
+    "1RT": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 20,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 5,
+      "totalt_hp": 20
+    },
+    "1TE": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 115,
+      "totalt_hp": 120
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "2JS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "5LH": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "BI1": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "EX0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "EX1": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "KE0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "MS0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "MX0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "TE0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "TN0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 50,
+      "totalt_hp": 50
+    }
+  },
+  "TFE2M": {
+    "1EL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 180,
+      "totalt_hp": 180
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TFY1K": {
+    "1AS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 160,
+      "totalt_hp": 160
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "NA0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TFY1K_ASTR": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 195,
+      "totalt_hp": 195
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TFY1K_FYSI": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 175,
+      "totalt_hp": 175
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 50,
+      "totalt_hp": 50
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TFY1K_GEOF": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 115,
+      "totalt_hp": 115
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 50,
+      "totalt_hp": 50
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TFY1K_MEKL": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 100,
+      "totalt_hp": 100
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TFY1K_METE": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TFY2M_ASTR": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 350,
+      "totalt_hp": 350
+    }
+  },
+  "TFY2M_ENER": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 260,
+      "totalt_hp": 260
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    }
+  },
+  "TFY2M_FYSI": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 425,
+      "totalt_hp": 425
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1SV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    }
+  },
+  "TFY2M_GEOF": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 215,
+      "totalt_hp": 215
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TFY2M_HALL": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 280,
+      "totalt_hp": 280
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    }
+  },
+  "TFY2M_KARN": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 330,
+      "totalt_hp": 330
+    },
+    "1SV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TFY2M_MATF": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 260,
+      "totalt_hp": 260
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 85,
+      "totalt_hp": 85
+    },
+    "1SV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TFY2M_MEKL": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 255,
+      "totalt_hp": 255
+    },
+    "1TV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TFY2M_METE": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 190,
+      "totalt_hp": 190
+    }
+  },
+  "TFY2M_TEOR": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 350,
+      "totalt_hp": 350
+    },
+    "1SV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TGE1K": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 195,
+      "totalt_hp": 195
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1KG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1PA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TGE1K_BIKG": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 180,
+      "totalt_hp": 180
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1PA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TGE1K_GEOV": {
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 185,
+      "totalt_hp": 185
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1PA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TGV2M_EURO": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 210,
+      "totalt_hp": 210
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1PA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    }
+  },
+  "TGV2M_GEOL": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 300,
+      "totalt_hp": 300
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    }
+  },
+  "TGV2M_HALL": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 50,
+      "totalt_hp": 50
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TGV2M_HYDR": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 290,
+      "totalt_hp": 290
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TGV2M_NAGE": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 290,
+      "totalt_hp": 290
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1ME": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TGV2M_PALE": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 300,
+      "totalt_hp": 300
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1PA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    }
+  },
+  "THH2M": {
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MP": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "THU2M": {
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    },
+    "1HY": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "HU0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    }
+  },
+  "TIE2Y": {
+    "1DL": {
+      "obligatoriska_hp": 30,
+      "valbara_hp": 0,
+      "totalt_hp": 30
+    },
+    "1DT": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1EL": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1FA": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 0,
+      "totalt_hp": 35
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1RT": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 5,
+      "totalt_hp": 15
+    },
+    "1TD": {
+      "obligatoriska_hp": 20,
+      "valbara_hp": 0,
+      "totalt_hp": 20
+    },
+    "1TE": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 0,
+      "totalt_hp": 35
+    },
+    "1TS": {
+      "obligatoriska_hp": 175,
+      "valbara_hp": 15,
+      "totalt_hp": 190
+    },
+    "2JS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TIL2M": {
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 75,
+      "totalt_hp": 75
+    },
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 70,
+      "totalt_hp": 70
+    }
+  },
+  "TIS2M": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 50,
+      "totalt_hp": 50
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 205,
+      "totalt_hp": 205
+    },
+    "1EL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TIT2Y": {
+    "1DL": {
+      "obligatoriska_hp": 50,
+      "valbara_hp": 120,
+      "totalt_hp": 170
+    },
+    "1DT": {
+      "obligatoriska_hp": 85,
+      "valbara_hp": 135,
+      "totalt_hp": 220
+    },
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MA": {
+      "obligatoriska_hp": 30,
+      "valbara_hp": 5,
+      "totalt_hp": 35
+    },
+    "1MD": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 80,
+      "totalt_hp": 85
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 20,
+      "totalt_hp": 25
+    },
+    "1RT": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 20,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 75,
+      "totalt_hp": 80
+    },
+    "1TE": {
+      "obligatoriska_hp": 25,
+      "valbara_hp": 35,
+      "totalt_hp": 60
+    }
+  },
+  "TKE1K": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 210,
+      "totalt_hp": 210
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TKE2M_AKKS": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    }
+  },
+  "TKE2M_ANKE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 165,
+      "totalt_hp": 165
+    }
+  },
+  "TKE2M_BIKE": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 160,
+      "totalt_hp": 160
+    }
+  },
+  "TKE2M_BINA": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 115,
+      "totalt_hp": 115
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TKE2M_EACH": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    }
+  },
+  "TKE2M_FYBE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 120,
+      "totalt_hp": 120
+    }
+  },
+  "TKE2M_FYKE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 105,
+      "totalt_hp": 105
+    }
+  },
+  "TKE2M_KEAL": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 290,
+      "totalt_hp": 290
+    }
+  },
+  "TKE2M_KEBI": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 180,
+      "totalt_hp": 180
+    }
+  },
+  "TKE2M_KEFE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 115,
+      "totalt_hp": 115
+    }
+  },
+  "TKE2M_ORKE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 110,
+      "totalt_hp": 110
+    }
+  },
+  "TKE2M_TEBE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 65,
+      "totalt_hp": 65
+    }
+  },
+  "TKE2M_TEKE": {
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 115,
+      "totalt_hp": 115
+    }
+  },
+  "TKK1Y": {
+    "1EL": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1FA": {
+      "obligatoriska_hp": 55,
+      "valbara_hp": 0,
+      "totalt_hp": 55
+    }
+  },
+  "TKT2M": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 220,
+      "totalt_hp": 220
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    }
+  },
+  "TKT2Y": {
+    "1FA": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1KB": {
+      "obligatoriska_hp": 125,
+      "valbara_hp": 220,
+      "totalt_hp": 345
+    },
+    "1MA": {
+      "obligatoriska_hp": 30,
+      "valbara_hp": 0,
+      "totalt_hp": 30
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 50,
+      "totalt_hp": 50
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 100,
+      "totalt_hp": 100
+    },
+    "3FB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "3FF": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    },
+    "3FG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "3FK": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 35,
+      "totalt_hp": 35
+    },
+    "3FN": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "3FX": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TKV1K": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 140,
+      "totalt_hp": 140
+    },
+    "2FE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "2JF": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "2KU": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    }
+  },
+  "TKV1K_CAMP": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 130,
+      "totalt_hp": 130
+    }
+  },
+  "TKV1K_DIST": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 120,
+      "totalt_hp": 120
+    },
+    "2JF": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "2KU": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TMA1K": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 245,
+      "totalt_hp": 245
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 70,
+      "totalt_hp": 70
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "2NE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TMA1Y": {
+    "1EL": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 10,
+      "totalt_hp": 15
+    },
+    "1FA": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 25,
+      "totalt_hp": 35
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 5,
+      "totalt_hp": 20
+    },
+    "1MI": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 20,
+      "totalt_hp": 25
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 5,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 80,
+      "valbara_hp": 15,
+      "totalt_hp": 95
+    },
+    "1TM": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1TS": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 15,
+      "totalt_hp": 25
+    }
+  },
+  "TMA2M": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 295,
+      "totalt_hp": 295
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 110,
+      "totalt_hp": 110
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "2NE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    }
+  },
+  "TMA2M_ALLM": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 180,
+      "totalt_hp": 180
+    }
+  },
+  "TMA2M_FINM": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "2NE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TMA2M_MATE": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 125,
+      "totalt_hp": 125
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TMA2M_STAT": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 85,
+      "totalt_hp": 85
+    }
+  },
+  "TMA2M_TILL": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 55,
+      "totalt_hp": 55
+    }
+  },
+  "TMA2M_TILM": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 135,
+      "totalt_hp": 135
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    }
+  },
+  "TMA2M_TIMS": {
+    "1MA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 60,
+      "totalt_hp": 60
+    },
+    "1MS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "1RT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TMB2Y": {
+    "1DL": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 30,
+      "totalt_hp": 45
+    },
+    "1FA": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1KB": {
+      "obligatoriska_hp": 60,
+      "valbara_hp": 45,
+      "totalt_hp": 105
+    },
+    "1MA": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 0,
+      "totalt_hp": 35
+    },
+    "1MB": {
+      "obligatoriska_hp": 210,
+      "valbara_hp": 90,
+      "totalt_hp": 300
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1RT": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 5,
+      "totalt_hp": 20
+    },
+    "1TD": {
+      "obligatoriska_hp": 20,
+      "valbara_hp": 5,
+      "totalt_hp": 25
+    },
+    "1TE": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 10,
+      "totalt_hp": 25
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TV": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "2FE": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "3FB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    }
+  },
+  "TME1Y": {
+    "1EL": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1FA": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 0,
+      "totalt_hp": 15
+    },
+    "1KB": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 5,
+      "totalt_hp": 20
+    },
+    "1MD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1TE": {
+      "obligatoriska_hp": 40,
+      "valbara_hp": 5,
+      "totalt_hp": 45
+    },
+    "1TM": {
+      "obligatoriska_hp": 40,
+      "valbara_hp": 10,
+      "totalt_hp": 50
+    },
+    "1TS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 5,
+      "totalt_hp": 10
+    },
+    "3MC": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 0,
+      "totalt_hp": 15
+    },
+    "3PE": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    }
+  },
+  "TMV2M": {
+    "1FA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 140,
+      "totalt_hp": 140
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 80,
+      "totalt_hp": 80
+    },
+    "1TE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1TM": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    }
+  },
+  "TMV2Y": {
+    "1FA": {
+      "obligatoriska_hp": 20,
+      "valbara_hp": 0,
+      "totalt_hp": 20
+    },
+    "1KB": {
+      "obligatoriska_hp": 25,
+      "valbara_hp": 0,
+      "totalt_hp": 25
+    },
+    "1MA": {
+      "obligatoriska_hp": 30,
+      "valbara_hp": 0,
+      "totalt_hp": 30
+    },
+    "1MB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1RT": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 15,
+      "totalt_hp": 25
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 0,
+      "totalt_hp": 10
+    },
+    "1TV": {
+      "obligatoriska_hp": 80,
+      "valbara_hp": 130,
+      "totalt_hp": 210
+    },
+    "2JS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "BI1": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 10,
+      "totalt_hp": 10
+    },
+    "MV0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "MX0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "TE0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    },
+    "TN0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 20,
+      "totalt_hp": 20
+    }
+  },
+  "TPA2M": {
+    "1BG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 75,
+      "totalt_hp": 75
+    },
+    "1PA": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 45,
+      "totalt_hp": 45
+    }
+  },
+  "TST2Y": {
+    "1DL": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 45,
+      "totalt_hp": 55
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1EL": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 15,
+      "totalt_hp": 25
+    },
+    "1FA": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 30,
+      "totalt_hp": 35
+    },
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 5,
+      "totalt_hp": 40
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 15,
+      "totalt_hp": 15
+    },
+    "1MS": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 5,
+      "totalt_hp": 15
+    },
+    "1RT": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 25,
+      "totalt_hp": 40
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 10,
+      "totalt_hp": 20
+    },
+    "1TE": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 70,
+      "totalt_hp": 105
+    },
+    "1TS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "2EH": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 25,
+      "totalt_hp": 40
+    },
+    "2FE": {
+      "obligatoriska_hp": 15,
+      "valbara_hp": 30,
+      "totalt_hp": 45
+    },
+    "2JS": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "2KU": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "5FT": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 25,
+      "totalt_hp": 30
+    },
+    "5LH": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 30,
+      "totalt_hp": 40
+    },
+    "TE0": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TTF2Y": {
+    "1DL": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 30,
+      "totalt_hp": 30
+    },
+    "1DT": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 25,
+      "totalt_hp": 25
+    },
+    "1EL": {
+      "obligatoriska_hp": 25,
+      "valbara_hp": 45,
+      "totalt_hp": 70
+    },
+    "1FA": {
+      "obligatoriska_hp": 95,
+      "valbara_hp": 160,
+      "totalt_hp": 255
+    },
+    "1GE": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 40,
+      "totalt_hp": 40
+    },
+    "1GV": {
+      "obligatoriska_hp": 20,
+      "valbara_hp": 5,
+      "totalt_hp": 25
+    },
+    "1KB": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MA": {
+      "obligatoriska_hp": 40,
+      "valbara_hp": 70,
+      "totalt_hp": 110
+    },
+    "1MD": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 15,
+      "totalt_hp": 20
+    },
+    "1RT": {
+      "obligatoriska_hp": 20,
+      "valbara_hp": 30,
+      "totalt_hp": 50
+    },
+    "1TD": {
+      "obligatoriska_hp": 60,
+      "valbara_hp": 50,
+      "totalt_hp": 110
+    },
+    "1TE": {
+      "obligatoriska_hp": 135,
+      "valbara_hp": 115,
+      "totalt_hp": 250
+    },
+    "1TG": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    },
+    "1TM": {
+      "obligatoriska_hp": 25,
+      "valbara_hp": 10,
+      "totalt_hp": 35
+    },
+    "1TS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 10,
+      "totalt_hp": 15
+    },
+    "1TV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 5,
+      "totalt_hp": 5
+    }
+  },
+  "TTM2Y": {
+    "1FA": {
+      "obligatoriska_hp": 35,
+      "valbara_hp": 10,
+      "totalt_hp": 45
+    },
+    "1KB": {
+      "obligatoriska_hp": 45,
+      "valbara_hp": 50,
+      "totalt_hp": 95
+    },
+    "1MA": {
+      "obligatoriska_hp": 30,
+      "valbara_hp": 5,
+      "totalt_hp": 35
+    },
+    "1MS": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 0,
+      "totalt_hp": 5
+    },
+    "1TD": {
+      "obligatoriska_hp": 10,
+      "valbara_hp": 5,
+      "totalt_hp": 15
+    },
+    "1TE": {
+      "obligatoriska_hp": 45,
+      "valbara_hp": 95,
+      "totalt_hp": 140
+    },
+    "1TG": {
+      "obligatoriska_hp": 5,
+      "valbara_hp": 5,
+      "totalt_hp": 10
+    },
+    "1TM": {
+      "obligatoriska_hp": 45,
+      "valbara_hp": 65,
+      "totalt_hp": 110
+    }
+  },
+  "TVP2M": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 250,
+      "totalt_hp": 250
+    }
+  },
+  "TVP2N": {
+    "1GV": {
+      "obligatoriska_hp": 0,
+      "valbara_hp": 85,
+      "totalt_hp": 85
+    }
+  }
+}
