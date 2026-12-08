@@ -17,7 +17,26 @@ function StaticData() {
     },
     classificationsProfiles_en: loadJSON("classifications-profiles_en.json")
   };
+  this.programScores = loadJSON("program_scores.json");
 }
+
+StaticData.prototype.getDimensions = function () {
+  return this.programScores.dimensions;
+}
+
+StaticData.prototype.getRandomScoredProgram = function () {
+  const programIds = Object.keys(this.programScores.programs);
+  const programId = programIds[Math.floor(Math.random() * programIds.length)];
+  return { programId, scores: this.programScores.programs[programId] };
+}
+
+StaticData.prototype.getProgramName = function (programId, lang) {
+  if (!["en", "sv"].some(el => el === lang))
+    lang = "en";
+  return this.studyData.programNames[lang][programId]?.[0] || programId;
+}
+
+// Metoder för att slumpa bland program som har poäng. Liknar de befintliga prototyp-metoderna
 
 StaticData.prototype.getUILabels = function (lang) {
   if (!["en", "sv"].some(el => el === lang))

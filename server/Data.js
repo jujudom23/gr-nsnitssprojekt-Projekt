@@ -1,8 +1,11 @@
 'use strict';
 
+import { distance, pointsFor } from "./scoring.js";
+
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
   this.polls = {};
+  this.rooms = {};
   this.polls['test'] = {
     lang: "en",
     questions: [
@@ -114,6 +117,167 @@ Data.prototype.submitAnswer = function(pollId, answer) {
     console.log("answers looks like ", answers, typeof answers);
   }
 }
+
+/*** Room methods ***/
+
+Data.prototype.roomExists = function (roomCode) {
+  return typeof this.rooms[roomCode] !== "undefined";
+}
+
+Data.prototype.createRoom = function() {
+  let roomCode;
+  do {
+    roomCode = String(Math.floor(1000 + Math.random() * 9000)); // Koden är en sträng mellan 1000 och 9999
+  } while (this.roomExists(roomCode)); // do-while gör att samma kod inte kan användas för fler än ett rum
+
+  this.rooms[roomCode] = {
+    roomCode: roomCode,
+    phase: "lobby",
+    hostPlayerId: null,
+    players: {},
+    rounds: [],
+    currentRound: -1
+  };
+
+  return this.rooms[roomCode];
+}
+
+Data.prototype.joinRoom = function(roomCode, playerId, nickname) {
+  if (!this.roomExists(roomCode)) {
+    return null;
+  }
+  const room = this.rooms[roomCode];
+  if (room.hostPlayerId === null) {
+    room.hostPlayerId = playerId; // Första spelaren som joinar blir host
+  }
+  room.players[playerId] = {
+    playerId: playerId,
+    nickname: nickname,
+    totalScore: 0
+  }; // objekt med playerId som nyckel inte array
+  return room;
+}
+
+Data.prototype.getRoom = function(roomCode) {
+  if (this.roomExists(roomCode)) {
+    return this.rooms[roomCode];
+  }
+  return null;
+}
+
+Data.prototype.getPublicRoom = function(roomCode) {
+  const room = this.getRoom(roomCode);
+  if (room === null) {
+    return null;
+  }
+  return {
+    roomCode: room.roomCode,
+    phase: room.phase,
+    hostPlayerId: room.hostPlayerId,
+    players: room.players
+  };
+}
+
+Data.prototype.startRound = function(roomCode, staticData) {
+  const room = this.getRoom(roomCode);
+  if (room === null) {
+    return null;
+  }
+
+  const dimensions = [...staticData.getDimensions()]; // Kopiera arrayen med dimensioner
+  const xIndex = Math.floor(Math.random() * dimensions.length);
+  const xDimensionId = dimensions.splice(xIndex, 1)[0]; // Ta bort den valda dimensionen från arrayen
+  const yIndex = Math.floor(Math.random() * dimensions.length);
+  const yDimensionId = dimensions[yIndex];
+
+  const program = staticData.getRandomScoredProgram();
+
+  const round = {
+    roundNumber: room.rounds.length + 1,
+    xDimensionId: xDimensionId,
+    yDimensionId: yDimensionId,
+    targetType: "program",
+    programId: program.programId,
+    truth: {
+      x: program.scores[xDimensionId],
+      y: program.scores[yDimensionId]
+    },
+    guesses: {}
+  };
+
+  room.rounds.push(round);
+  room.currentRound = room.rounds.length - 1;
+  room.phase = "guessing";
+  return round;
+
+}
+
+Data.prototype.getPublicRound = function(roomCode) {
+  const room = this.getRoom(roomCode);
+  if (room === null || room.currentRound < 0) {
+    return null;
+  }
+  const round = room.rounds[room.currentRound];
+  return {
+    roundNumber: round.roundNumber,
+    xDimensionId: round.xDimensionId,
+    yDimensionId: round.yDimensionId,
+    targetType: round.targetType,
+    programId: round.programId
+  };
+}
+
+Data.prototype.submitGuess = function(roomCode, playerId, x, y) {
+  const room = this.getRoom(roomCode);
+  if (room === null || room.phase !== "guessing" || !room.players[playerId]) {
+    return null;
+  }
+  const round = room.rounds[room.currentRound];
+
+  const guess = {
+    x: Math.min(100, Math.max(0, Number(x))), // Clamp between 0 and 100
+    y: Math.min(100, Math.max(0, Number(y)))
+  };
+  const dist = distance(guess, round.truth);
+
+  round.guesses[playerId] = {
+    x: guess.x,
+    y: guess.y,
+    distance: Math.round(dist * 10) / 10,
+    points: pointsFor(dist)
+  };
+
+  const everyoneHasGuessed = 
+    Object.keys(round.guesses).length === Object.keys(room.players).length;
+  return { everyoneHasGuessed: everyoneHasGuessed };
+}
+
+Data.prototype.revealRound = function(roomCode) {
+  const room = this.getRoom(roomCode);
+  if (room === null || room.phase !== "guessing") {
+    return null;
+  }
+  const round = room.rounds[room.currentRound];
+
+  for (const playerId in round.guesses) {
+    room.players[playerId].totalScore += round.guesses[playerId].points;
+  }
+  room.phase = "reveal";
+
+  return {
+    roundNumber: round.roundNumber,
+    programId: round.programId,
+    truth: round.truth, 
+    guesses: round.guesses,
+    players: room.players
+  };
+}
+
+// truth skickas inte till spelarna under rundan, getPublicRound skickar allt förutom truth
+// Servern räknar poäng, inte klienten för att undvika fusk
+// phase hindrar också fusk, går inte att skicka gissningar utanför phase "guessing"
+// ändrar man gissning skrivs den över, guesses har playeId som nyckel
+// submitGuess returnerar everyoneHasGuessed, socket använder den för att avgöra när facit ska visas
 
 export { Data };
 
