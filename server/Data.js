@@ -3,6 +3,7 @@
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
   this.polls = {};
+  this.rooms = {};
   this.polls['test'] = {
     lang: "en",
     questions: [
@@ -113,6 +114,53 @@ Data.prototype.submitAnswer = function(pollId, answer) {
       answers[answer] += 1
     console.log("answers looks like ", answers, typeof answers);
   }
+}
+
+/*** Room methods ***/
+
+Data.prototype.roomExists = function (roomCode) {
+  return typeof this.rooms[roomCode] !== "undefined";
+}
+
+Data.prototype.createRoom = function() {
+  let roomCode;
+  do {
+    roomCode = String(Math.floor(1000 + Math.random() * 9000)); // Koden är en sträng mellan 1000 och 9999
+  } while (this.roomExists(roomCode)); // do-while gör att samma kod inte kan användas för fler än ett rum
+
+  this.rooms[roomCode] = {
+    roomCode: roomCode,
+    phase: "lobby",
+    hostPlayerId: null,
+    players: {},
+    rounds: [],
+    currentRound: -1
+  };
+
+  return this.rooms[roomCode];
+}
+
+Data.prototype.joinRoom = function(roomCode, playerId, nickname) {
+  if (!this.roomExists(roomCode)) {
+    return null;
+  }
+  const room = this.rooms[roomCode];
+  if (room.hostPlayerId === null) {
+    room.hostPlayerId = playerId; // Första spelaren som joinar blir host
+  }
+  room.players[playerId] = {
+    playerId: playerId,
+    nickname: nickname,
+    totalScore: 0
+  }; // objekt med playerId som nyckel inte array
+  return room;
+}
+
+Data.prototype.getRoom = function(roomCode) {
+  if (this.roomExists(roomCode)) {
+    return this.rooms[roomCode];
+  }
+  return null;
 }
 
 export { Data };

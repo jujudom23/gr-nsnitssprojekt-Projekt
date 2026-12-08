@@ -1,0 +1,8 @@
+{
+  "dimensions": ["theory_practice", "nature_technology", "math", "programming", "sustainability"],
+  "programs": {
+    "TST2Y": { "theory_practice": 45, "nature_technology": 70, "math": 60, "programming": 55, "sustainability": 85 },
+    "TIT2Y": { "theory_practice": 55, "nature_technology": 90, "math": 70, "programming": 95, "sustainability": 30 },
+    "TES2Y": { "theory_practice": 50, "nature_technology": 60, "math": 75, "programming": 35, "sustainability": 95 }
+  }
+}
