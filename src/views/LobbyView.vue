@@ -1,14 +1,19 @@
 <template>
   <div>
-    {{pollId}}
+    <h2>Rumskod: {{pollId}}</h2>
     <div v-if="!joined">
-      <input type="text" v-model="userName">
+      <h4>Användarnamn</h4>
+      <label for="name">Namn</label><br>
+      <input type="text" id="name" v-model="userName" placeholder="T.ex. Namn"><br>
       <button v-on:click="participateInPoll">
         {{ this.uiLabels.participateInPoll }}
       </button>
     </div>
     <div v-if="joined">
-      <p>Waiting for host to start poll</p>
+      <p>You are: <b>{{ userName }}</b></p>
+      <p>Waiting for host to start game</p>
+
+      <p>Participants:</p>
       {{ participants }}
   </div>
   </div>
@@ -34,7 +39,7 @@ export default {
     this.pollId = this.$route.params.id;
     socket.on( "uiLabels", labels => this.uiLabels = labels );
     socket.on( "participantsUpdate", p => this.participants = p );
-    socket.on( "startPoll", () => this.$router.push("/poll/" + this.pollId) );
+    socket.on( "startPoll", () => this.$router.push("/play/" + this.pollId) );
     socket.emit( "joinPoll", this.pollId );
     socket.emit( "getUILabels", this.lang );
   },
