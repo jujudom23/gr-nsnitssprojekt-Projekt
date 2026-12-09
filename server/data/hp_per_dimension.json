@@ -1,0 +1,667 @@
+{
+  "TAK2M": {
+    "theory_practice": 0,
+    "nature_technology": 60,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TAT2M": {
+    "theory_practice": 0,
+    "nature_technology": 60,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TBI2M": {
+    "theory_practice": 0,
+    "nature_technology": 820,
+    "math": 0,
+    "programming": 15,
+    "sustainability": 0
+  },
+  "TBK2M": {
+    "theory_practice": 0,
+    "nature_technology": 25,
+    "math": 0,
+    "programming": 300,
+    "sustainability": 0
+  },
+  "TBK2M_BIOL": {
+    "theory_practice": 0,
+    "nature_technology": 10,
+    "math": 0,
+    "programming": 285,
+    "sustainability": 0
+  },
+  "TBK2M_DATA": {
+    "theory_practice": 0,
+    "nature_technology": 25,
+    "math": 0,
+    "programming": 270,
+    "sustainability": 0
+  },
+  "TBM1K": {
+    "theory_practice": 0,
+    "nature_technology": 580,
+    "math": 10,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TBM1K_BIKG": {
+    "theory_practice": 0,
+    "nature_technology": 285,
+    "math": 10,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TBM1K_BIOL": {
+    "theory_practice": 0,
+    "nature_technology": 580,
+    "math": 10,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TBT2M": {
+    "theory_practice": 0,
+    "nature_technology": 145,
+    "math": 0,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TBY1Y": {
+    "theory_practice": 0,
+    "nature_technology": 175,
+    "math": 20,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TDA2M_BIMA": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 5,
+    "programming": 115,
+    "sustainability": 0
+  },
+  "TDA2M_DAEN": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 5,
+    "programming": 170,
+    "sustainability": 0
+  },
+  "TDA2M_MAST": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 50,
+    "programming": 170,
+    "sustainability": 0
+  },
+  "TDV1K": {
+    "theory_practice": 0,
+    "nature_technology": 5,
+    "math": 55,
+    "programming": 200,
+    "sustainability": 0
+  },
+  "TDV2M": {
+    "theory_practice": 0,
+    "nature_technology": 5,
+    "math": 10,
+    "programming": 575,
+    "sustainability": 0
+  },
+  "TDV2M_DATA": {
+    "theory_practice": 0,
+    "nature_technology": 5,
+    "math": 10,
+    "programming": 575,
+    "sustainability": 0
+  },
+  "TEB2M": {
+    "theory_practice": 0,
+    "nature_technology": 90,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TEF2M": {
+    "theory_practice": 0,
+    "nature_technology": 165,
+    "math": 5,
+    "programming": 0,
+    "sustainability": 5
+  },
+  "TEL1Y": {
+    "theory_practice": 0,
+    "nature_technology": 190,
+    "math": 35,
+    "programming": 15,
+    "sustainability": 0
+  },
+  "TEL2Y": {
+    "theory_practice": 5,
+    "nature_technology": 255,
+    "math": 45,
+    "programming": 45,
+    "sustainability": 95
+  },
+  "TEO1K": {
+    "theory_practice": 0,
+    "nature_technology": 20,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 165
+  },
+  "TES2Y": {
+    "theory_practice": 20,
+    "nature_technology": 395,
+    "math": 45,
+    "programming": 25,
+    "sustainability": 85
+  },
+  "TFE2M": {
+    "theory_practice": 0,
+    "nature_technology": 65,
+    "math": 5,
+    "programming": 0,
+    "sustainability": 160
+  },
+  "TFY1K": {
+    "theory_practice": 5,
+    "nature_technology": 215,
+    "math": 60,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TFY1K_ASTR": {
+    "theory_practice": 0,
+    "nature_technology": 200,
+    "math": 55,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TFY1K_FYSI": {
+    "theory_practice": 0,
+    "nature_technology": 175,
+    "math": 70,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TFY1K_GEOF": {
+    "theory_practice": 0,
+    "nature_technology": 175,
+    "math": 70,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TFY1K_MEKL": {
+    "theory_practice": 0,
+    "nature_technology": 165,
+    "math": 55,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TFY1K_METE": {
+    "theory_practice": 0,
+    "nature_technology": 125,
+    "math": 25,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TFY2M_ASTR": {
+    "theory_practice": 0,
+    "nature_technology": 345,
+    "math": 0,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TFY2M_ENER": {
+    "theory_practice": 5,
+    "nature_technology": 250,
+    "math": 5,
+    "programming": 5,
+    "sustainability": 25
+  },
+  "TFY2M_FYSI": {
+    "theory_practice": 5,
+    "nature_technology": 445,
+    "math": 5,
+    "programming": 10,
+    "sustainability": 20
+  },
+  "TFY2M_GEOF": {
+    "theory_practice": 5,
+    "nature_technology": 300,
+    "math": 10,
+    "programming": 30,
+    "sustainability": 20
+  },
+  "TFY2M_HALL": {
+    "theory_practice": 5,
+    "nature_technology": 265,
+    "math": 20,
+    "programming": 5,
+    "sustainability": 25
+  },
+  "TFY2M_KARN": {
+    "theory_practice": 0,
+    "nature_technology": 330,
+    "math": 5,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TFY2M_MATF": {
+    "theory_practice": 0,
+    "nature_technology": 245,
+    "math": 110,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TFY2M_MEKL": {
+    "theory_practice": 0,
+    "nature_technology": 290,
+    "math": 5,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TFY2M_METE": {
+    "theory_practice": 0,
+    "nature_technology": 205,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TFY2M_TEOR": {
+    "theory_practice": 0,
+    "nature_technology": 345,
+    "math": 10,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TGE1K": {
+    "theory_practice": 0,
+    "nature_technology": 280,
+    "math": 15,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TGE1K_BIKG": {
+    "theory_practice": 0,
+    "nature_technology": 275,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TGE1K_GEOV": {
+    "theory_practice": 0,
+    "nature_technology": 260,
+    "math": 15,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TGV2M_EURO": {
+    "theory_practice": 0,
+    "nature_technology": 290,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TGV2M_GEOL": {
+    "theory_practice": 5,
+    "nature_technology": 385,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 10
+  },
+  "TGV2M_HALL": {
+    "theory_practice": 0,
+    "nature_technology": 45,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 50
+  },
+  "TGV2M_HYDR": {
+    "theory_practice": 5,
+    "nature_technology": 380,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 25
+  },
+  "TGV2M_NAGE": {
+    "theory_practice": 5,
+    "nature_technology": 385,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 15
+  },
+  "TGV2M_PALE": {
+    "theory_practice": 5,
+    "nature_technology": 390,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 5
+  },
+  "THH2M": {
+    "theory_practice": 0,
+    "nature_technology": 65,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 55
+  },
+  "THU2M": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 165
+  },
+  "TIE2Y": {
+    "theory_practice": 10,
+    "nature_technology": 230,
+    "math": 45,
+    "programming": 65,
+    "sustainability": 0
+  },
+  "TIL2M": {
+    "theory_practice": 5,
+    "nature_technology": 150,
+    "math": 0,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TIS2M": {
+    "theory_practice": 0,
+    "nature_technology": 5,
+    "math": 0,
+    "programming": 315,
+    "sustainability": 0
+  },
+  "TIT2Y": {
+    "theory_practice": 0,
+    "nature_technology": 105,
+    "math": 55,
+    "programming": 550,
+    "sustainability": 0
+  },
+  "TKE1K": {
+    "theory_practice": 0,
+    "nature_technology": 210,
+    "math": 50,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TKE2M_AKKS": {
+    "theory_practice": 0,
+    "nature_technology": 60,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_ANKE": {
+    "theory_practice": 0,
+    "nature_technology": 165,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_BIKE": {
+    "theory_practice": 0,
+    "nature_technology": 205,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_BINA": {
+    "theory_practice": 0,
+    "nature_technology": 120,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_EACH": {
+    "theory_practice": 0,
+    "nature_technology": 60,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_FYBE": {
+    "theory_practice": 0,
+    "nature_technology": 120,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_FYKE": {
+    "theory_practice": 0,
+    "nature_technology": 105,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_KEAL": {
+    "theory_practice": 0,
+    "nature_technology": 290,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_KEBI": {
+    "theory_practice": 0,
+    "nature_technology": 195,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_KEFE": {
+    "theory_practice": 0,
+    "nature_technology": 115,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_ORKE": {
+    "theory_practice": 0,
+    "nature_technology": 110,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_TEBE": {
+    "theory_practice": 0,
+    "nature_technology": 65,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKE2M_TEKE": {
+    "theory_practice": 0,
+    "nature_technology": 115,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKK1Y": {
+    "theory_practice": 0,
+    "nature_technology": 60,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TKT2M": {
+    "theory_practice": 0,
+    "nature_technology": 260,
+    "math": 0,
+    "programming": 10,
+    "sustainability": 10
+  },
+  "TKT2Y": {
+    "theory_practice": 0,
+    "nature_technology": 655,
+    "math": 40,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TKV1K": {
+    "theory_practice": 80,
+    "nature_technology": 145,
+    "math": 10,
+    "programming": 0,
+    "sustainability": 60
+  },
+  "TKV1K_CAMP": {
+    "theory_practice": 0,
+    "nature_technology": 135,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 20
+  },
+  "TKV1K_DIST": {
+    "theory_practice": 25,
+    "nature_technology": 125,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 20
+  },
+  "TMA1K": {
+    "theory_practice": 25,
+    "nature_technology": 35,
+    "math": 325,
+    "programming": 65,
+    "sustainability": 0
+  },
+  "TMA1Y": {
+    "theory_practice": 0,
+    "nature_technology": 210,
+    "math": 30,
+    "programming": 5,
+    "sustainability": 0
+  },
+  "TMA2M": {
+    "theory_practice": 10,
+    "nature_technology": 0,
+    "math": 400,
+    "programming": 45,
+    "sustainability": 0
+  },
+  "TMA2M_ALLM": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 180,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TMA2M_FINM": {
+    "theory_practice": 10,
+    "nature_technology": 0,
+    "math": 60,
+    "programming": 15,
+    "sustainability": 0
+  },
+  "TMA2M_MATE": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 130,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TMA2M_STAT": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 140,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TMA2M_TILL": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 55,
+    "programming": 50,
+    "sustainability": 0
+  },
+  "TMA2M_TILM": {
+    "theory_practice": 5,
+    "nature_technology": 15,
+    "math": 160,
+    "programming": 25,
+    "sustainability": 0
+  },
+  "TMA2M_TIMS": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 80,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TMB2Y": {
+    "theory_practice": 10,
+    "nature_technology": 405,
+    "math": 45,
+    "programming": 130,
+    "sustainability": 5
+  },
+  "TME1Y": {
+    "theory_practice": 0,
+    "nature_technology": 155,
+    "math": 30,
+    "programming": 15,
+    "sustainability": 0
+  },
+  "TMV2M": {
+    "theory_practice": 0,
+    "nature_technology": 260,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TMV2Y": {
+    "theory_practice": 15,
+    "nature_technology": 345,
+    "math": 40,
+    "programming": 5,
+    "sustainability": 15
+  },
+  "TPA2M": {
+    "theory_practice": 0,
+    "nature_technology": 135,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 0
+  },
+  "TST2Y": {
+    "theory_practice": 225,
+    "nature_technology": 130,
+    "math": 60,
+    "programming": 105,
+    "sustainability": 50
+  },
+  "TTF2Y": {
+    "theory_practice": 10,
+    "nature_technology": 595,
+    "math": 155,
+    "programming": 215,
+    "sustainability": 80
+  },
+  "TTM2Y": {
+    "theory_practice": 0,
+    "nature_technology": 395,
+    "math": 50,
+    "programming": 10,
+    "sustainability": 0
+  },
+  "TVP2M": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 250
+  },
+  "TVP2N": {
+    "theory_practice": 0,
+    "nature_technology": 0,
+    "math": 0,
+    "programming": 0,
+    "sustainability": 85
+  }
+}

@@ -56,14 +56,14 @@ button {
     font-size: 1rem; 
     font-weight: 600; 
     border: none; 
-    borer-radius: 8px;
+    border-radius: 8px;
     background-color: #0d9488;
     color: white; 
     cursor: pointer; 
 }
 
 button:disabled {
-    bakground-color: #94a3b8;
+    background-color: #94a3b8;
     cursor: not-allowed;
 }
 

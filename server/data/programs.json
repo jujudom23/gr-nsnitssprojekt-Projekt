@@ -1,0 +1,180 @@
+{
+  "dimensions": [
+    "theory_practice",
+    "nature_technology",
+    "math",
+    "programming",
+    "sustainability"
+  ],
+  "programs": {
+    "TST2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i system i teknik och samhälle",
+        "en": "Master's Programme in Sociotechnical Systems Engineering"
+      },
+      "scores": {
+        "theory_practice": 45,
+        "nature_technology": 70,
+        "math": 60,
+        "programming": 55,
+        "sustainability": 85
+      }
+    },
+    "TIT2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i informationsteknologi",
+        "en": "Master's Programme in Computer and Information Engineering"
+      },
+      "scores": {
+        "theory_practice": 55,
+        "nature_technology": 90,
+        "math": 70,
+        "programming": 95,
+        "sustainability": 30
+      }
+    },
+    "TES2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i energisystem",
+        "en": "Master's Programme in Energy Systems Engineering"
+      },
+      "scores": {
+        "theory_practice": 50,
+        "nature_technology": 60,
+        "math": 75,
+        "programming": 35,
+        "sustainability": 95
+      }
+    },
+    "TEL2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i elektroteknik",
+        "en": "Master's Programme in Electrical Engineering"
+      },
+      "scores": {
+        "theory_practice": 60,
+        "nature_technology": 90,
+        "math": 80,
+        "programming": 55,
+        "sustainability": 50
+      }
+    },
+    "TIE2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i industriell ekonomi",
+        "en": "Master's Programme in Industrial Engineering and Management"
+      },
+      "scores": {
+        "theory_practice": 60,
+        "nature_technology": 75,
+        "math": 65,
+        "programming": 35,
+        "sustainability": 50
+      }
+    },
+    "TKT2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i kemiteknik",
+        "en": "Master's Programme in Chemical Engineering"
+      },
+      "scores": {
+        "theory_practice": 55,
+        "nature_technology": 50,
+        "math": 65,
+        "programming": 25,
+        "sustainability": 70
+      }
+    },
+    "TMB2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i molekylär bioteknik",
+        "en": "Master's Programme in Molecular Biotechnology Engineering"
+      },
+      "scores": {
+        "theory_practice": 50,
+        "nature_technology": 35,
+        "math": 55,
+        "programming": 55,
+        "sustainability": 55
+      }
+    },
+    "TMV2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i miljö- och vattenteknik",
+        "en": "Master's Programme in Environmental and Water Engineering"
+      },
+      "scores": {
+        "theory_practice": 60,
+        "nature_technology": 35,
+        "math": 60,
+        "programming": 35,
+        "sustainability": 95
+      }
+    },
+    "TTF2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i teknisk fysik",
+        "en": "Master's Programme in Engineering Physics"
+      },
+      "scores": {
+        "theory_practice": 25,
+        "nature_technology": 65,
+        "math": 95,
+        "programming": 60,
+        "sustainability": 40
+      }
+    },
+    "TTM2Y": {
+      "name": {
+        "sv": "Civilingenjörsprogrammet i teknisk fysik med materialvetenskap",
+        "en": "Master's Programme in Materials Engineering"
+      },
+      "scores": {
+        "theory_practice": 40,
+        "nature_technology": 60,
+        "math": 80,
+        "programming": 35,
+        "sustainability": 60
+      }
+    },
+    "TDV1K": {
+      "name": {
+        "sv": "Kandidatprogram i datavetenskap",
+        "en": "Bachelor's Programme in Computer Science"
+      },
+      "scores": {
+        "theory_practice": 40,
+        "nature_technology": 90,
+        "math": 70,
+        "programming": 95,
+        "sustainability": 20
+      }
+    },
+    "TMA1K": {
+      "name": {
+        "sv": "Kandidatprogram i matematik",
+        "en": "Bachelor's Programme in Mathematics"
+      },
+      "scores": {
+        "theory_practice": 10,
+        "nature_technology": 50,
+        "math": 100,
+        "programming": 30,
+        "sustainability": 15
+      }
+    },
+    "TBM1K": {
+      "name": {
+        "sv": "Kandidatprogram i biologi/molekylärbiologi",
+        "en": "Bachelor's Programme in Biology/Molecular Biology"
+      },
+      "scores": {
+        "theory_practice": 50,
+        "nature_technology": 10,
+        "math": 25,
+        "programming": 15,
+        "sustainability": 65
+      }
+    }
+  }
+}
