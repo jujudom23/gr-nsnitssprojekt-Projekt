@@ -1,53 +1,66 @@
 <template>
   <div>
-    <h2>Rumskod: {{pollId}}</h2>
-    <div v-if="!joined">
-      <h4>Användarnamn</h4>
-      <label for="name">Namn</label><br>
-      <input type="text" id="name" v-model="userName" placeholder="T.ex. Namn"><br>
-      <button v-on:click="participateInPoll">
-        {{ this.uiLabels.participateInPoll }}
-      </button>
-    </div>
-    <div v-if="joined">
-      <p>You are: <b>{{ userName }}</b></p>
-      <p>Waiting for host to start game</p>
+    <h2>Rumskod: {{ roomCode }}</h2>
 
+    <div v-if="!joined">
+      <label for="name">Namn</label><br />
+      <input type="text" id="name" v-model="userName" placeholder="T.ex. Namn" /><br />
+      <button v-on:click="joinRoom" :disabled="!userName">
+        {{ uiLabels.participateInPoll }}
+      </button>
+      <p v-if="error">Rummet {{ roomCode }} finns inte.</p>
+    </div>
+
+    <div v-else>
+      <p>
+        You are: <b>{{ userName }}</b>
+      </p>
+      <p>Waiting for host to start game</p>
       <p>Participants:</p>
-      {{ participants }}
-  </div>
+      <ul>
+        <li v-for="p in players" v-bind:key="p.playerId">{{ p.nickname }}</li>
+      </ul>
+    </div>
   </div>
 </template>
 
 <script>
-import io from 'socket.io-client';
-const socket = io("localhost:3000");
+import { socket, addListeners } from "../socket.js";
 
 export default {
-  name: 'LobbyView',
+  name: "LobbyView",
   data: function () {
     return {
-      userName: "",
-      pollId: "inactive poll",
-      uiLabels: {},
-      joined: false,
       lang: localStorage.getItem("lang") || "en",
-      participants: []
-    }
+      uiLabels: {},
+      roomCode: "",
+      userName: "",
+      joined: false,
+      error: false,
+      players: [],
+    };
   },
   created: function () {
-    this.pollId = this.$route.params.id;
-    socket.on( "uiLabels", labels => this.uiLabels = labels );
-    socket.on( "participantsUpdate", p => this.participants = p );
-    socket.on( "startPoll", () => this.$router.push("/play/" + this.pollId) );
-    socket.emit( "joinPoll", this.pollId );
-    socket.emit( "getUILabels", this.lang );
+    this.roomCode = this.$route.params.id;
+    this.removeListeners = addListeners({
+      uiLabels: (labels) => (this.uiLabels = labels),
+      roomUpdate: (room) => {
+        this.players = Object.values(room.players);
+        this.joined = true;
+      },
+      roomError: () => (this.error = true),
+      roundStarted: () => this.$router.push("/play/" + this.roomCode),
+    });
+    socket.emit("getUILabels", this.lang);
+  },
+  unmounted: function () {
+    this.removeListeners();
   },
   methods: {
-    participateInPoll: function () {
-      socket.emit( "participateInPoll", {pollId: this.pollId, name: this.userName} )
-      this.joined = true;
-    }
-  }
-}
+    joinRoom: function () {
+      this.error = false;
+      socket.emit("joinRoom", { roomCode: this.roomCode, nickname: this.userName });
+    },
+  },
+};
 </script>

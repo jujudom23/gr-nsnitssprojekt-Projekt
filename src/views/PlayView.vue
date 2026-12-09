@@ -1,70 +1,157 @@
 <script>
-import SpectrumGrid from '../components/SpectrumGrid.vue'
+import { socket, addListeners } from "../socket.js";
+import SpectrumGrid from "../components/SpectrumGrid.vue";
 
 export default {
-    name: 'PlayView',
-    components: {
-        SpectrumGrid
+  name: "PlayView",
+  components: { SpectrumGrid },
+  data() {
+    return {
+      lang: localStorage.getItem("lang") || "en",
+      uiLabels: {},
+      roomCode: "",
+      round: null,
+      selectedCoords: null,
+      state: "guessing",
+      result: null,
+    };
+  },
+  computed: {
+    question() {
+      if (!this.round || !this.uiLabels.whereDoesProgramLand) return "";
+      return this.uiLabels.whereDoesProgramLand.replace(
+        "{program}",
+        this.round.programName[this.lang]
+      );
     },
-    data() {
-        return {
-            selectedCoords: null
-        }
+    axisLabels() {
+      if (!this.round) return {};
+      const l = this.uiLabels;
+      return {
+        xLeft: l["dim_" + this.round.xDimensionId + "_low"],
+        xRight: l["dim_" + this.round.xDimensionId + "_high"],
+        yBottom: l["dim_" + this.round.yDimensionId + "_low"],
+        yTop: l["dim_" + this.round.yDimensionId + "_high"],
+      };
     },
-    methods: {
-        onPinPlaced(coords) {
-            this.selectedCoords = coords
-        },
-        lockIn() {
-            if (!this.selectedCoords) return
-            console.log('Ready to send to sercver:', this.selectedCoords)
-
-        }
-    }
-}
+    results() {
+      if (!this.result) return [];
+      return Object.keys(this.result.guesses)
+        .map((id) => ({
+          playerId: id,
+          nickname: this.result.players[id].nickname,
+          points: this.result.guesses[id].points,
+          distance: this.result.guesses[id].distance,
+          totalScore: this.result.players[id].totalScore,
+        }))
+        .sort((a, b) => b.points - a.points);
+    },
+  },
+  created() {
+    this.roomCode = this.$route.params.id;
+    this.removeListeners = addListeners({
+      uiLabels: (labels) => (this.uiLabels = labels),
+      roundStarted: (round) => {
+        this.round = round;
+        this.selectedCoords = null;
+        this.result = null;
+        this.state = "guessing";
+      },
+      guessReceived: () => (this.state = "waiting"),
+      roundRevealed: (result) => {
+        this.result = result;
+        this.state = "reveal";
+      },
+    });
+    socket.emit("getUILabels", this.lang);
+    socket.emit("getRound", this.roomCode);
+  },
+  unmounted() {
+    this.removeListeners();
+  },
+  methods: {
+    onPinPlaced(coords) {
+      this.selectedCoords = coords;
+    },
+    lockIn() {
+      if (!this.selectedCoords) return;
+      socket.emit("submitGuess", {
+        roomCode: this.roomCode,
+        x: this.selectedCoords.x,
+        y: this.selectedCoords.y,
+      });
+    },
+    nextRound() {
+      socket.emit("startRound", this.roomCode);
+    },
+  },
+};
 </script>
 
 <template>
+  <main class="play-page">
+    <p v-if="!round">Waiting for the round to start…</p>
 
-    <main class="play-page">
-    <h1>Where does Energisystem land? </h1>
+    <template v-else>
+      <h1>{{ question }}</h1>
 
-    <SpectrumGrid @place-pin="onPinPlaced" />
+      <SpectrumGrid
+        :key="round.roundNumber"
+        :x-left-label="axisLabels.xLeft"
+        :x-right-label="axisLabels.xRight"
+        :y-bottom-label="axisLabels.yBottom"
+        :y-top-label="axisLabels.yTop"
+        :truth="result ? result.truth : null"
+        :locked="state !== 'guessing'"
+        @place-pin="onPinPlaced"
+      />
 
-    <p v-if="selectedCoords">
-        Selected: X = {{ selectedCoords.x }}, Y = {{ selectedCoords.y }}
-    </p>
-    <p v-else> Tap anywhere on the grid to place your pin. </p>
+      <template v-if="state === 'guessing'">
+        <p v-if="selectedCoords">
+          Selected: X = {{ selectedCoords.x }}, Y = {{ selectedCoords.y }}
+        </p>
+        <p v-else>Tap anywhere on the grid to place your pin.</p>
+        <button :disabled="!selectedCoords" @click="lockIn">Lock in</button>
+      </template>
 
-    <button :disabled="!selectedCoords" @click="lockIn">
-        LockIn
-    </button>
-</main>
+      <p v-if="state === 'waiting'">Waiting for the other players…</p>
+
+      <div v-if="state === 'reveal'">
+        <h2>Results</h2>
+        <ol>
+          <li v-for="r in results" :key="r.playerId">
+            {{ r.nickname }}: {{ r.points }} p ({{ r.distance }} away) – total
+            {{ r.totalScore }}
+          </li>
+        </ol>
+        <button @click="nextRound">Next round</button>
+      </div>
+    </template>
+  </main>
 </template>
 
 <style scoped>
 .play-page {
-    display: flex; 
-    flex-direction: column; 
-    align-items: center; 
-    gap: 1rem; 
-    padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
 }
 
 button {
-    padding: 0.75 rem 2 rem; 
-    font-size: 1rem; 
-    font-weight: 600; 
-    border: none; 
-    border-radius: 8px;
-    background-color: #0d9488;
-    color: white; 
-    cursor: pointer; 
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #0d9488;
+  color: white;
+  cursor: pointer;
 }
 
 button:disabled {
-    background-color: #94a3b8;
-    cursor: not-allowed;
+  background-color: #94a3b8;
+  cursor: not-allowed;
 }
-
 </style>

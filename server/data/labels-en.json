@@ -8,5 +8,16 @@
 	"randomCourseQuestion": "Generate random course question",
 	"changeLanguage": "Byt till svenska",
 	"about": "About",
-	"participateInPoll": "Participate in poll"
+	"participateInPoll": "Participate in poll",
+	"whereDoesProgramLand": "Where does {program} land?",
+  	"dim_theory_practice_low": "Theoretical",
+  	"dim_theory_practice_high": "Hands-on",
+  	"dim_nature_technology_low": "Bio & nature",
+  	"dim_nature_technology_high": "Technology",
+  	"dim_math_low": "Little math",
+  	"dim_math_high": "Lots of math",
+  	"dim_programming_low": "Little programming",
+  	"dim_programming_high": "Lots of programming",
+  	"dim_sustainability_low": "Little sustainability",
+  	"dim_sustainability_high": "Lots of sustainability"
 }

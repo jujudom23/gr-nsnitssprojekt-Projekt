@@ -124,7 +124,7 @@ Data.prototype.roomExists = function (roomCode) {
   return typeof this.rooms[roomCode] !== "undefined";
 }
 
-Data.prototype.createRoom = function() {
+Data.prototype.createRoom = function(hostPlayerId) {
   let roomCode;
   do {
     roomCode = String(Math.floor(1000 + Math.random() * 9000)); // Koden är en sträng mellan 1000 och 9999
@@ -133,7 +133,7 @@ Data.prototype.createRoom = function() {
   this.rooms[roomCode] = {
     roomCode: roomCode,
     phase: "lobby",
-    hostPlayerId: null,
+    hostPlayerId: hostPlayerId,
     players: {},
     rounds: [],
     currentRound: -1

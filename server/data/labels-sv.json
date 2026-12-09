@@ -8,5 +8,16 @@
 	"randomCourseQuestion": "Skapa slumpad kursfråga",
 	"changeLanguage": "Change to English",
 	"about": "Om oss",
-	"participateInPoll": "Delta i enkäten"
+	"participateInPoll": "Delta i enkäten",
+	"whereDoesProgramLand": "Vart landar {program}?",
+	"dim_theory_practice_low": "Teoretiskt",
+	"dim_theory_practice_high": "Praktiskt",
+	"dim_nature_technology_low": "Biologi & natur",
+	"dim_nature_technology_high": "Teknik",
+	"dim_math_low": "Lite matte",
+	"dim_math_high": "Mycket matte",
+	"dim_programming_low": "Lite programmering",
+	"dim_programming_high": "Mycket programmering",
+	"dim_sustainability_low": "Lite hållbarhet",
+	"dim_sustainability_high": "Mycket hållbarhet"
 }

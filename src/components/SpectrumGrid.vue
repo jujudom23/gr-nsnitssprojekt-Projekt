@@ -5,7 +5,9 @@ export default {
         xLeftLabel: { type: String, default: 'Theory' },
         xRightLabel: { type: String, default: 'Hands-On' },
         yTopLabel: { type: String, default: 'Tech' },
-        yBottomLabel: { type: String, default: 'Bio & Nature' }
+        yBottomLabel: { type: String, default: 'Bio & Nature' },
+        truth: { type: Object, default: null },
+        locked: { type: Boolean, default: false }
     },
     emits: ['place-pin'],
     data() {
@@ -16,6 +18,9 @@ export default {
     
     methods: {
         handlePointerDown(event) {
+            if (this.locked) {
+                return
+            };
             const rect = event.currentTarget.getBoundingClientRect()
             const rawX = ((event.clientX - rect.left) / rect.width) *100
 
@@ -71,6 +76,15 @@ export default {
                 stroke="#ffffff"
                 stroke-width="1.2"
 
+            />
+            <circle
+                v-if="truth"
+                :cx="truth.x"
+                :cy="100 - truth.y"
+                r="4"
+                fill="#dc2626"
+                stroke="#ffffff"
+                stroke-width="1.2"
             />
         </svg>
 
