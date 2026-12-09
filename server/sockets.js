@@ -42,8 +42,20 @@ function sockets(io, socket, data, staticData) {
     io.to(d.pollId).emit('submittedAnswersUpdate', data.getSubmittedAnswers(d.pollId));
   });
   
+  function publicRoundWithNames(roomCode) {
+    const round = data.getPublicRound(roomCode);
+    if (round === null) {
+      return null;
+    }
+    round.programName = {
+      sv: staticData.getProgramName(round.programId, 'sv'),
+      en: staticData.getProgramName(round.programId, 'en')
+    };
+    return round;
+  }
+
   socket.on('createRoom', function () {
-    const room = data.createRoom();
+    const room = data.createRoom(socket.id);
     socket.emit('roomCreated', { roomCode: room.roomCode });
   })
 
@@ -63,7 +75,14 @@ function sockets(io, socket, data, staticData) {
       return;
     }
     data.startRound(roomCode, staticData);
-    io.to(roomCode).emit('roundStarted', data.getPublicRound(roomCode));
+    io.to(roomCode).emit('roundStarted', publicRoundWithNames(roomCode));
+  });
+
+  socket.on('getRound', function (roomCode) {
+    const round = publicRoundWithNames(roomCode);
+    if (round !== null) {
+      socket.emit('roundStarted', round);
+    }
   });
 
   socket.on('submitGuess', function (d) {

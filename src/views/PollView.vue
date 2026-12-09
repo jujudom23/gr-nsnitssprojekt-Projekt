@@ -11,8 +11,7 @@
 <script>
 // @ is an alias to /src
 import QuestionComponent from '@/components/QuestionComponent.vue';
-import io from 'socket.io-client';
-const socket = io("localhost:3000");
+import { socket } from '../socket.js';
 
 export default {
   name: 'PollView',
