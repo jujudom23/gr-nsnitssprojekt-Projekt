@@ -3,8 +3,8 @@
     <h2>Rumskod: {{ roomCode }}</h2>
 
     <div v-if="!joined">
-      <label for="name">Namn</label><br>
-      <input type="text" id="name" v-model="userName" placeholder="T.ex. Namn"><br>
+      <label for="name">Namn</label><br />
+      <input type="text" id="name" v-model="userName" placeholder="T.ex. Namn" /><br />
       <button v-on:click="joinRoom" :disabled="!userName">
         {{ uiLabels.participateInPoll }}
       </button>
@@ -12,7 +12,9 @@
     </div>
 
     <div v-else>
-      <p>You are: <b>{{ userName }}</b></p>
+      <p>
+        You are: <b>{{ userName }}</b>
+      </p>
       <p>Waiting for host to start game</p>
       <p>Participants:</p>
       <ul>
@@ -23,10 +25,10 @@
 </template>
 
 <script>
-import { socket } from '../socket.js';
+import { socket, addListeners } from "../socket.js";
 
 export default {
-  name: 'LobbyView',
+  name: "LobbyView",
   data: function () {
     return {
       lang: localStorage.getItem("lang") || "en",
@@ -35,31 +37,30 @@ export default {
       userName: "",
       joined: false,
       error: false,
-      players: []
-    }
+      players: [],
+    };
   },
   created: function () {
     this.roomCode = this.$route.params.id;
-    socket.on("uiLabels", labels => this.uiLabels = labels);
-    socket.on("roomUpdate", room => {
-      this.players = Object.values(room.players);
-      this.joined = true;
+    this.removeListeners = addListeners({
+      uiLabels: (labels) => (this.uiLabels = labels),
+      roomUpdate: (room) => {
+        this.players = Object.values(room.players);
+        this.joined = true;
+      },
+      roomError: () => (this.error = true),
+      roundStarted: () => this.$router.push("/play/" + this.roomCode),
     });
-    socket.on("roomError", () => this.error = true);
-    socket.on("roundStarted", () => this.$router.push("/play/" + this.roomCode));
     socket.emit("getUILabels", this.lang);
   },
   unmounted: function () {
-    socket.off("uiLabels");
-    socket.off("roomUpdate");
-    socket.off("roomError");
-    socket.off("roundStarted");
+    this.removeListeners();
   },
   methods: {
     joinRoom: function () {
       this.error = false;
       socket.emit("joinRoom", { roomCode: this.roomCode, nickname: this.userName });
-    }
-  }
-}
+    },
+  },
+};
 </script>

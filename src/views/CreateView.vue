@@ -3,13 +3,15 @@
     <h2>Rumskod: {{ roomCode }}</h2>
 
     <div v-if="!hostJoined">
-      <label for="hostName">Your name</label><br>
-      <input type="text" id="hostName" v-model="hostName" placeholder="Name">
+      <label for="hostName">Your name</label><br />
+      <input type="text" id="hostName" v-model="hostName" placeholder="Name" />
       <button v-on:click="joinAsPlayer" :disabled="!hostName || !roomCode">
         Enter as player
       </button>
     </div>
-    <p v-else>You are: <b>{{ hostName }}</b></p>
+    <p v-else>
+      You are: <b>{{ hostName }}</b>
+    </p>
 
     <div id="participants">
       <h3>Participants</h3>
@@ -18,14 +20,12 @@
       </ul>
     </div>
 
-    <button v-if="hostJoined" v-on:click="startRound">
-      Starta spelet
-    </button>
+    <button v-if="hostJoined" v-on:click="startRound">Starta spelet</button>
   </div>
 </template>
 
 <script>
-import { socket } from "../socket.js";
+import { socket, addListeners } from "../socket.js";
 
 export default {
   name: "CreateView",
@@ -40,18 +40,17 @@ export default {
     };
   },
   created: function () {
-    socket.on("uiLabels", (labels) => (this.uiLabels = labels));
-    socket.on("roomCreated", d => this.roomCode = d.roomCode);
-    socket.on("roomUpdate", room => this.players = Object.values(room.players));
-    socket.on("roundStarted", () => this.$router.push("/play/" + this.roomCode));
+    this.removeListeners = addListeners({
+      uiLabels: (labels) => (this.uiLabels = labels),
+      roomCreated: (d) => (this.roomCode = d.roomCode),
+      roomUpdate: (room) => (this.players = Object.values(room.players)),
+      roundStarted: () => this.$router.push("/play/" + this.roomCode),
+    });
     socket.emit("getUILabels", this.lang);
     socket.emit("createRoom");
   },
   unmounted: function () {
-    socket.off("uiLabels");
-    socket.off("roomCreated");
-    socket.off("roomUpdate");
-    socket.off("roundStarted");
+    this.removeListeners();
   },
   methods: {
     joinAsPlayer: function () {
@@ -61,7 +60,7 @@ export default {
 
     startRound: function () {
       socket.emit("startRound", this.roomCode);
-    }
-  }
+    },
+  },
 };
 </script>

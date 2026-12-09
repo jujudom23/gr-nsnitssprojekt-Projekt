@@ -1,9 +1,9 @@
 <script>
-import { socket } from '../socket.js'
-import SpectrumGrid from '../components/SpectrumGrid.vue'
+import { socket, addListeners } from "../socket.js";
+import SpectrumGrid from "../components/SpectrumGrid.vue";
 
 export default {
-  name: 'PlayView',
+  name: "PlayView",
   components: { SpectrumGrid },
   data() {
     return {
@@ -13,75 +13,79 @@ export default {
       round: null,
       selectedCoords: null,
       state: "guessing",
-      result: null
-    }
+      result: null,
+    };
   },
   computed: {
     question() {
-      if (!this.round || !this.uiLabels.whereDoesProgramLand) return ""
-      return this.uiLabels.whereDoesProgramLand.replace("{program}", this.round.programName[this.lang])
+      if (!this.round || !this.uiLabels.whereDoesProgramLand) return "";
+      return this.uiLabels.whereDoesProgramLand.replace(
+        "{program}",
+        this.round.programName[this.lang]
+      );
     },
     axisLabels() {
-      if (!this.round) return {}
-      const l = this.uiLabels
+      if (!this.round) return {};
+      const l = this.uiLabels;
       return {
-        xLeft:   l["dim_" + this.round.xDimensionId + "_low"],
-        xRight:  l["dim_" + this.round.xDimensionId + "_high"],
+        xLeft: l["dim_" + this.round.xDimensionId + "_low"],
+        xRight: l["dim_" + this.round.xDimensionId + "_high"],
         yBottom: l["dim_" + this.round.yDimensionId + "_low"],
-        yTop:    l["dim_" + this.round.yDimensionId + "_high"]
-      }
+        yTop: l["dim_" + this.round.yDimensionId + "_high"],
+      };
     },
     results() {
-      if (!this.result) return []
-      return Object.keys(this.result.guesses).map(id => ({
-        playerId: id,
-        nickname: this.result.players[id].nickname,
-        points: this.result.guesses[id].points,
-        distance: this.result.guesses[id].distance,
-        totalScore: this.result.players[id].totalScore
-      })).sort((a, b) => b.points - a.points)
-    }
+      if (!this.result) return [];
+      return Object.keys(this.result.guesses)
+        .map((id) => ({
+          playerId: id,
+          nickname: this.result.players[id].nickname,
+          points: this.result.guesses[id].points,
+          distance: this.result.guesses[id].distance,
+          totalScore: this.result.players[id].totalScore,
+        }))
+        .sort((a, b) => b.points - a.points);
+    },
   },
   created() {
-    this.roomCode = this.$route.params.id
-    socket.on("uiLabels", labels => this.uiLabels = labels)
-    socket.on("roundStarted", round => {
-      this.round = round
-      this.selectedCoords = null
-      this.result = null
-      this.state = "guessing"
-    })
-    socket.on("guessReceived", () => this.state = "waiting")
-    socket.on("roundRevealed", result => {
-      this.result = result
-      this.state = "reveal"
-    })
-    socket.emit("getUILabels", this.lang)
-    socket.emit("getRound", this.roomCode)
+    this.roomCode = this.$route.params.id;
+    this.removeListeners = addListeners({
+      uiLabels: (labels) => (this.uiLabels = labels),
+      roundStarted: (round) => {
+        this.round = round;
+        this.selectedCoords = null;
+        this.result = null;
+        this.state = "guessing";
+      },
+      guessReceived: () => (this.state = "waiting"),
+      roundRevealed: (result) => {
+        this.result = result;
+        this.state = "reveal";
+      },
+    });
+    socket.emit("getUILabels", this.lang);
+    socket.emit("getRound", this.roomCode);
   },
   unmounted() {
-    socket.off("uiLabels")
-    socket.off("roundStarted")
-    socket.off("guessReceived")
-    socket.off("roundRevealed")
+    this.removeListeners();
   },
   methods: {
     onPinPlaced(coords) {
-      this.selectedCoords = coords
+      this.selectedCoords = coords;
     },
     lockIn() {
-      if (!this.selectedCoords) return
+      if (!this.selectedCoords) return;
       socket.emit("submitGuess", {
         roomCode: this.roomCode,
         x: this.selectedCoords.x,
-        y: this.selectedCoords.y
-      })
+        y: this.selectedCoords.y,
+      });
     },
     nextRound() {
-      socket.emit("startRound", this.roomCode)
-    }
-  }
-}
+      socket.emit("startRound", this.roomCode);
+    },
+  },
+};
 </script>
 
 <template>
@@ -116,7 +120,8 @@ export default {
         <h2>Results</h2>
         <ol>
           <li v-for="r in results" :key="r.playerId">
-            {{ r.nickname }}: {{ r.points }} p ({{ r.distance }} away) – total {{ r.totalScore }}
+            {{ r.nickname }}: {{ r.points }} p ({{ r.distance }} away) – total
+            {{ r.totalScore }}
           </li>
         </ol>
         <button @click="nextRound">Next round</button>
