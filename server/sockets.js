@@ -63,7 +63,7 @@ function sockets(io, socket, data, staticData) {
       return;
     }
     data.startRound(roomCode, staticData);
-    io.to(roomCode).emit('roundStarted', data.getPublicRoom(roomCode));
+    io.to(roomCode).emit('roundStarted', data.getPublicRound(roomCode));
   });
 
   socket.on('submitGuess', function (d) {
@@ -71,7 +71,7 @@ function sockets(io, socket, data, staticData) {
     if (result === null) {
       return;
     }
-    socket.emit('guessRecieved');
+    socket.emit('guessReceived');
     if (result.everyoneHasGuessed) {
       io.to(d.roomCode).emit('roundRevealed', data.revealRound(d.roomCode));
     }
