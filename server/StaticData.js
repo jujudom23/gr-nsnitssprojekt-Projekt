@@ -38,10 +38,16 @@ StaticData.prototype.getProgramName = function (programId, lang) {
 
 // Metoder för att slumpa bland program som har poäng. Liknar de befintliga prototyp-metoderna
 
+//Modifierad för en json fil
 StaticData.prototype.getUILabels = function (lang) {
   if (!["en", "sv"].some(el => el === lang))
     lang = "en";
-  return loadJSON(`labels-${lang}.json`);
+  const all = loadJSON("labels.json");
+  const labels = {};
+  for (const key in all) {
+    labels[key] = all[key][lang] ?? all[key].en;
+  }
+  return labels;
 }
 
 StaticData.prototype.getRandomCourseQuestion = function (lang) {
