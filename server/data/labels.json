@@ -1,23 +1,27 @@
 {
+  "appTitle": {
+    "en": "TekNat Spectrum",
+    "sv": "TekNat Spectrum"
+  },
   "sales-pitch": {
-    "en": "Simply. Great. Polling.",
-    "sv": "Svar. Helt. Enkelt."
+    "en": "Where do the programs land?",
+    "sv": "Vart landar programmen?"
   },
   "subHeading": {
-    "en": "A simple polling tool",
-    "sv": "Ett enkelt enkätverktyg"
+    "en": "A game for exploring the engineering and science programs at Uppsala University",
+    "sv": "Ett spel för att utforska teknik- och naturvetenskapsprogrammen vid Uppsala universitet"
   },
   "invite": {
-    "en": "Invite participants with this link:",
-    "sv": "Bjud in deltagare med den här länken:"
+    "en": "Invite players with this code:",
+    "sv": "Bjud in spelare med den här koden:"
   },
   "createPoll": {
-    "en": "Create poll",
-    "sv": "Skapa röstning"
+    "en": "Create game",
+    "sv": "Skapa spel"
   },
   "participatePoll": {
-    "en": "Participate in poll",
-    "sv": "Delta i röstning"
+    "en": "Join game",
+    "sv": "Gå med i spel"
   },
   "question": {
     "en": "Question",
@@ -36,24 +40,116 @@
     "sv": "Om oss"
   },
   "participateInPoll": {
-    "en": "Participate in poll",
-    "sv": "Delta i enkäten"
+    "en": "Join room",
+    "sv": "Gå med i rummet"
   },
   "enterPollID": {
-    "en": "Enter poll ID",
-    "sv": "Ange enkät-ID"
+    "en": "Enter room code",
+    "sv": "Ange rumskod"
+  },
+  "roomCode": {
+    "en": "Room code",
+    "sv": "Rumskod"
+  },
+  "roomNotFound": {
+    "en": "Room {roomCode} doesn't exist.",
+    "sv": "Rummet {roomCode} finns inte."
+  },
+  "yourName": {
+    "en": "Your name",
+    "sv": "Ditt namn"
+  },
+  "namePlaceholder": {
+    "en": "Name",
+    "sv": "Namn"
+  },
+  "enterAsPlayer": {
+    "en": "Enter as player",
+    "sv": "Gå med som spelare"
+  },
+  "youAre": {
+    "en": "You are",
+    "sv": "Du är"
+  },
+  "participants": {
+    "en": "Players",
+    "sv": "Spelare"
+  },
+  "startGame": {
+    "en": "Start game",
+    "sv": "Starta spelet"
+  },
+  "waitingForHost": {
+    "en": "Waiting for the host to start the game…",
+    "sv": "Väntar på att värden ska starta spelet…"
+  },
+  "waitingForRound": {
+    "en": "Waiting for the round to start…",
+    "sv": "Väntar på att rundan ska börja…"
+  },
+  "whereDoesProgramLand": {
+    "en": "Where does {program} land?",
+    "sv": "Vart landar {program}?"
   },
   "selectedPosition": {
-    "en": "Select",
+    "en": "Selected position",
     "sv": "Vald position"
   },
   "tapAnywhereToPlace": {
     "en": "Tap anywhere on the grid to place your pin.",
     "sv": "Tryck någonstans i koordinatsystemet för att placera din pin."
   },
-  "whereDoesProgramLand": {
-    "en": "Where does {program} land?",
-    "sv": "Vart landar {program}?"
+  "lockIn": {
+    "en": "Lock in",
+    "sv": "Lås in"
+  },
+  "waitingForPlayers": {
+    "en": "Waiting for the other players…",
+    "sv": "Väntar på de andra spelarna…"
+  },
+  "results": {
+    "en": "Results",
+    "sv": "Resultat"
+  },
+  "player": {
+    "en": "Player",
+    "sv": "Spelare"
+  },
+  "roundPoints": {
+    "en": "This round",
+    "sv": "Den här rundan"
+  },
+  "totalScore": {
+    "en": "Total",
+    "sv": "Totalt"
+  },
+  "distanceAway": {
+    "en": "{distance} away",
+    "sv": "{distance} ifrån"
+  },
+  "noGuess": {
+    "en": "No guess",
+    "sv": "Ingen gissning"
+  },
+  "nextRound": {
+    "en": "Next round",
+    "sv": "Nästa runda"
+  },
+  "waitingForNextRound": {
+    "en": "Waiting for the host to start the next round…",
+    "sv": "Väntar på att värden ska starta nästa runda…"
+  },
+  "gameOver": {
+    "en": "Game over",
+    "sv": "Spelet är slut"
+  },
+  "winner": {
+    "en": "{name} wins!",
+    "sv": "{name} vinner!"
+  },
+  "backToStart": {
+    "en": "Back to start",
+    "sv": "Tillbaka till start"
   },
   "dim_theory_practice_low": {
     "en": "Theoretical",
