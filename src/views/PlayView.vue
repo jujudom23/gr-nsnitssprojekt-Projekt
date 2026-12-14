@@ -1,10 +1,11 @@
 <script>
 import { socket, addListeners } from "../socket.js";
 import SpectrumGrid from "../components/SpectrumGrid.vue";
+import ScoreBoard from "../components/ScoreBoard.vue";
 
 export default {
   name: "PlayView",
-  components: { SpectrumGrid },
+  components: { SpectrumGrid, ScoreBoard },
   data() {
     return {
       lang: localStorage.getItem("lang") || "en",
@@ -14,6 +15,7 @@ export default {
       selectedCoords: null,
       state: "guessing",
       result: null,
+      myPlayerId: ""
     };
   },
   computed: {
@@ -47,6 +49,17 @@ export default {
         .sort((a, b) => b.points - a.points);
     },
   },
+  otherPins() {
+    if (!this.result) return [];
+    return Object.keys(this.result.guesses)
+      .filter((id) => id !== socket.id)
+      .map((id) => ({
+        playerId: id,
+        nickname: this.result.players[id].nickname,
+        x: this.result.guesses[id].x,
+        y: this.result.guesses[id].y,
+      }));
+  },
   created() {
     this.roomCode = this.$route.params.id;
     this.removeListeners = addListeners({
@@ -60,6 +73,7 @@ export default {
       guessReceived: () => (this.state = "waiting"),
       roundRevealed: (result) => {
         this.result = result;
+        this.myPlayerId = socket.id;
         this.state = "reveal";
       },
     });
@@ -90,7 +104,7 @@ export default {
 
 <template>
   <main class="play-page">
-    <p v-if="!round">Waiting for the round to start…</p>
+    <p v-if="!round">{{ uiLabels.waitingForRound }}</p>
 
     <template v-else>
       <h1>{{ question }}</h1>
@@ -103,6 +117,7 @@ export default {
         :y-top-label="axisLabels.yTop"
         :truth="result ? result.truth : null"
         :locked="state !== 'guessing'"
+        :other-pins="otherPins"
         @place-pin="onPinPlaced"
       />
 
@@ -111,20 +126,19 @@ export default {
           {{uiLabels.selectedPosition}}: X = {{ selectedCoords.x }}, Y = {{ selectedCoords.y }}
         </p>
         <p v-else>{{uiLabels.tapAnywhereToPlace}}</p>
-        <button :disabled="!selectedCoords" @click="lockIn">Lock in</button>
+        <button :disabled="!selectedCoords" @click="lockIn">{{ uiLabels.lockIn }}</button>
       </template>
 
-      <p v-if="state === 'waiting'">Waiting for the other players…</p>
+      <p v-if="state === 'waiting'">{{ uiLabels.waitingForPlayers }}</p>
 
       <div v-if="state === 'reveal'">
         <h2>Results</h2>
-        <ol>
-          <li v-for="r in results" :key="r.playerId">
-            {{ r.nickname }}: {{ r.points }} p ({{ r.distance }} away) – total
-            {{ r.totalScore }}
-          </li>
-        </ol>
-        <button @click="nextRound">Next round</button>
+        <ScoreBoard
+          :result="result"
+          :ui-labels="uiLabels"
+          :my-player-id="myPlayerId"
+        />
+        <button @click="nextRound">{{ uiLabels.nextRound }}</button>
       </div>
     </template>
   </main>
@@ -153,5 +167,13 @@ button {
 button:disabled {
   background-color: #94a3b8;
   cursor: not-allowed;
+}
+
+.reveal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
 }
 </style>

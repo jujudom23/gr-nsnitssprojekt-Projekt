@@ -7,7 +7,8 @@ export default {
         yTopLabel: { type: String, default: 'Tech' },
         yBottomLabel: { type: String, default: 'Bio & Nature' },
         truth: { type: Object, default: null },
-        locked: { type: Boolean, default: false }
+        locked: { type: Boolean, default: false },
+        otherPins: { type: Array, default: () => [] }
     },
     emits: ['place-pin'],
     data() {
@@ -65,6 +66,24 @@ export default {
             <!-- main center crosshairs -->
             <line x1="50" y1="0" x2="50" y2="100" stroke="#1e293b" stroke-width="1" />
             <line x1="0" y1="50" x2="100" y2="50" stroke="#1e293b" stroke-width="1" />
+
+            <g v-for="p in otherPins" :key="p.playerId">
+                <circle 
+                    :cx="p.x"
+                    :cy="100-p.y"
+                    r="3"
+                    fill="#6366f1"
+                    stroke="#ffffff"
+                    stroke-width="1"
+                />
+                <text
+                :x="p.x"
+                :y="100-p.y"
+                text-anchor="middle"
+                font-size="4"
+                fill="#1e293b"
+                >{{ p.nickname}}</text>
+            </g>
 
             <!-- player pin (convert Y back to SVG coordinates: 100-y) --> 
             <circle 
