@@ -9,6 +9,9 @@
 	"changeLanguage": "Change to English",
 	"about": "Om oss",
 	"participateInPoll": "Delta i enkäten",
+	"enterPollID": "Ange enkät-ID",
+	"selectedPosition": "Vald position",
+	"tapAnywhereToPlace": "Tryck någonstans i koordinatsystemet för att placera din pin.",
 	"whereDoesProgramLand": "Vart landar {program}?",
 	"dim_theory_practice_low": "Teoretiskt",
 	"dim_theory_practice_high": "Praktiskt",
@@ -20,4 +23,5 @@
 	"dim_programming_high": "Mycket programmering",
 	"dim_sustainability_low": "Lite hållbarhet",
 	"dim_sustainability_high": "Mycket hållbarhet"
+	
 }

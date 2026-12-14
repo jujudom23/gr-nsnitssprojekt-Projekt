@@ -1,0 +1,98 @@
+{
+  "sales-pitch": {
+    "en": "Simply. Great. Polling.",
+    "sv": "Svar. Helt. Enkelt."
+  },
+  "subHeading": {
+    "en": "A simple polling tool",
+    "sv": "Ett enkelt enkätverktyg"
+  },
+  "invite": {
+    "en": "Invite participants with this link:",
+    "sv": "Bjud in deltagare med den här länken:"
+  },
+  "createPoll": {
+    "en": "Create poll",
+    "sv": "Skapa röstning"
+  },
+  "participatePoll": {
+    "en": "Participate in poll",
+    "sv": "Delta i röstning"
+  },
+  "question": {
+    "en": "Question",
+    "sv": "Fråga"
+  },
+  "randomCourseQuestion": {
+    "en": "Generate random course question",
+    "sv": "Skapa slumpad kursfråga"
+  },
+  "changeLanguage": {
+    "en": "Byt till svenska",
+    "sv": "Change to English"
+  },
+  "about": {
+    "en": "About",
+    "sv": "Om oss"
+  },
+  "participateInPoll": {
+    "en": "Participate in poll",
+    "sv": "Delta i enkäten"
+  },
+  "enterPollID": {
+    "en": "Enter poll ID",
+    "sv": "Ange enkät-ID"
+  },
+  "selectedPosition": {
+    "en": "Select",
+    "sv": "Vald position"
+  },
+  "tapAnywhereToPlace": {
+    "en": "Tap anywhere on the grid to place your pin.",
+    "sv": "Tryck någonstans i koordinatsystemet för att placera din pin."
+  },
+  "whereDoesProgramLand": {
+    "en": "Where does {program} land?",
+    "sv": "Vart landar {program}?"
+  },
+  "dim_theory_practice_low": {
+    "en": "Theoretical",
+    "sv": "Teoretiskt"
+  },
+  "dim_theory_practice_high": {
+    "en": "Hands-on",
+    "sv": "Praktiskt"
+  },
+  "dim_nature_technology_low": {
+    "en": "Bio & nature",
+    "sv": "Biologi & natur"
+  },
+  "dim_nature_technology_high": {
+    "en": "Technology",
+    "sv": "Teknik"
+  },
+  "dim_math_low": {
+    "en": "Little math",
+    "sv": "Lite matte"
+  },
+  "dim_math_high": {
+    "en": "Lots of math",
+    "sv": "Mycket matte"
+  },
+  "dim_programming_low": {
+    "en": "Little programming",
+    "sv": "Lite programmering"
+  },
+  "dim_programming_high": {
+    "en": "Lots of programming",
+    "sv": "Mycket programmering"
+  },
+  "dim_sustainability_low": {
+    "en": "Little sustainability",
+    "sv": "Lite hållbarhet"
+  },
+  "dim_sustainability_high": {
+    "en": "Lots of sustainability",
+    "sv": "Mycket hållbarhet"
+  }
+}

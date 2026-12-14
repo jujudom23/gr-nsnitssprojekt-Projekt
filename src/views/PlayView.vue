@@ -108,9 +108,9 @@ export default {
 
       <template v-if="state === 'guessing'">
         <p v-if="selectedCoords">
-          Selected: X = {{ selectedCoords.x }}, Y = {{ selectedCoords.y }}
+          {{uiLabels.selectedPosition}}: X = {{ selectedCoords.x }}, Y = {{ selectedCoords.y }}
         </p>
-        <p v-else>Tap anywhere on the grid to place your pin.</p>
+        <p v-else>{{uiLabels.tapAnywhereToPlace}}</p>
         <button :disabled="!selectedCoords" @click="lockIn">Lock in</button>
       </template>
 
