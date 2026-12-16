@@ -1,6 +1,7 @@
 'use strict';
 
 import { distance, pointsFor } from "./scoring.js";
+const ROUND_SECONDS = 30;
 
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
@@ -202,6 +203,7 @@ Data.prototype.startRound = function(roomCode, staticData) {
       x: program.scores[xDimensionId],
       y: program.scores[yDimensionId]
     },
+    endsAt: Date.now() + ROUND_SECONDS * 1000,
     guesses: {}
   };
 
@@ -223,7 +225,8 @@ Data.prototype.getPublicRound = function(roomCode) {
     xDimensionId: round.xDimensionId,
     yDimensionId: round.yDimensionId,
     targetType: round.targetType,
-    programId: round.programId
+    programId: round.programId,
+    endsAt: round.endsAt
   };
 }
 
@@ -273,13 +276,45 @@ Data.prototype.revealRound = function(roomCode) {
   };
 }
 
+Data.prototype.allPlayersHaveGuessed = function(roomCode) {
+  const room = this.getRoom(roomCode);
+  if (room === null || room.phase !== "guessing") {
+    return false;
+  }
+  const round = room.rounds[room.currentRound];
+  const playerCount = Object.keys(room.players).length;
+  return playerCount > 0 && Object.keys(round.guesses).length >= playerCount;
+}
+
+Data.prototype.removePlayer = function(playerId) {
+  const affectedRooms = [];
+  for (const roomCode in this.rooms) {
+    const room = this.rooms[roomCode];
+    if (!room.players[playerId] && room.hostPlayerId !== playerId) {
+      continue;
+    }
+    delete room.players[playerId];
+    
+    if (room.currentRound >= 0) {
+      delete room.rounds[room.currentRound].guesses[playerId];
+    }
+    
+    if (room.hostPlayerId === playerId) {
+      const remaining = Object.keys(room.players);
+      room.hostPlayerId = remaining.length > 0 ? remaining[0] : null;
+    }
+    affectedRooms.push(roomCode);
+  }
+  return affectedRooms;
+}
+
 // truth skickas inte till spelarna under rundan, getPublicRound skickar allt förutom truth
 // Servern räknar poäng, inte klienten för att undvika fusk
 // phase hindrar också fusk, går inte att skicka gissningar utanför phase "guessing"
 // ändrar man gissning skrivs den över, guesses har playeId som nyckel
 // submitGuess returnerar everyoneHasGuessed, socket använder den för att avgöra när facit ska visas
 
-export { Data };
+export { Data, ROUND_SECONDS };
 
 
 

@@ -1,3 +1,15 @@
+import { ROUND_SECONDS } from "./Data.js";
+
+const roundTimers = {};
+function endRound(io, data, roomCode) {
+  clearTimeout(roundTimers[roomCode]);
+  delete roundTimers[roomCode];
+  const result = data.revealRound(roomCode);
+  if (result !== null) {
+    io.to(roomCode).emit('roundRevealed', result);
+  }
+}
+
 function sockets(io, socket, data, staticData) {
   
   socket.on('getUILabels', function(lang) {
@@ -69,14 +81,20 @@ function sockets(io, socket, data, staticData) {
     io.to(room.roomCode).emit('roomUpdate', data.getPublicRoom(room.roomCode));
   });
 
-  socket.on('startRound', function (roomCode) {
+    socket.on('startRound', function (roomCode) {
     const room = data.getRoom(roomCode);
     if (room === null || room.hostPlayerId !== socket.id) {
       return;
     }
     data.startRound(roomCode, staticData);
+    clearTimeout(roundTimers[roomCode]);
+    roundTimers[roomCode] = setTimeout(function () {
+      endRound(io, data, roomCode);
+    }, ROUND_SECONDS * 1000);
     io.to(roomCode).emit('roundStarted', publicRoundWithNames(roomCode));
   });
+
+    
 
   socket.on('getRound', function (roomCode) {
     const round = publicRoundWithNames(roomCode);
@@ -92,9 +110,20 @@ function sockets(io, socket, data, staticData) {
     }
     socket.emit('guessReceived');
     if (result.everyoneHasGuessed) {
-      io.to(d.roomCode).emit('roundRevealed', data.revealRound(d.roomCode));
+      endRound(io, data, d.roomCode);
     }
   });
-}
 
+
+  socket.on('disconnect', function () {
+    const roomCodes = data.removePlayer(socket.id);
+    for (const roomCode of roomCodes) {
+      io.to(roomCode).emit('roomUpdate', data.getPublicRoom(roomCode));
+      if (data.allPlayersHaveGuessed(roomCode)) {
+        endRound(io, data, roomCode);
+      }
+    }
+  });
+
+}
 export { sockets };
