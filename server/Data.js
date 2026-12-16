@@ -1,6 +1,7 @@
 'use strict';
 
 import { distance, pointsFor } from "./scoring.js";
+const ROUND_SECONDS = 30;
 
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
@@ -202,6 +203,7 @@ Data.prototype.startRound = function(roomCode, staticData) {
       x: program.scores[xDimensionId],
       y: program.scores[yDimensionId]
     },
+    endsAt: Date.now() + ROUND_SECONDS * 1000,
     guesses: {}
   };
 
@@ -223,7 +225,8 @@ Data.prototype.getPublicRound = function(roomCode) {
     xDimensionId: round.xDimensionId,
     yDimensionId: round.yDimensionId,
     targetType: round.targetType,
-    programId: round.programId
+    programId: round.programId,
+    endsAt: round.endsAt
   };
 }
 
@@ -279,7 +282,7 @@ Data.prototype.revealRound = function(roomCode) {
 // ändrar man gissning skrivs den över, guesses har playeId som nyckel
 // submitGuess returnerar everyoneHasGuessed, socket använder den för att avgöra när facit ska visas
 
-export { Data };
+export { Data, ROUND_SECONDS };
 
 
 
