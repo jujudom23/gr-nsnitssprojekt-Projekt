@@ -114,5 +114,16 @@ function sockets(io, socket, data, staticData) {
     }
   });
 
+
+  socket.on('disconnect', function () {
+    const roomCodes = data.removePlayer(socket.id);
+    for (const roomCode of roomCodes) {
+      io.to(roomCode).emit('roomUpdate', data.getPublicRoom(roomCode));
+      if (data.allPlayersHaveGuessed(roomCode)) {
+        endRound(io, data, roomCode);
+      }
+    }
+  });
+
 }
 export { sockets };

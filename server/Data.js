@@ -276,6 +276,38 @@ Data.prototype.revealRound = function(roomCode) {
   };
 }
 
+Data.prototype.allPlayersHaveGuessed = function(roomCode) {
+  const room = this.getRoom(roomCode);
+  if (room === null || room.phase !== "guessing") {
+    return false;
+  }
+  const round = room.rounds[room.currentRound];
+  const playerCount = Object.keys(room.players).length;
+  return playerCount > 0 && Object.keys(round.guesses).length >= playerCount;
+}
+
+Data.prototype.removePlayer = function(playerId) {
+  const affectedRooms = [];
+  for (const roomCode in this.rooms) {
+    const room = this.rooms[roomCode];
+    if (!room.players[playerId] && room.hostPlayerId !== playerId) {
+      continue;
+    }
+    delete room.players[playerId];
+    
+    if (room.currentRound >= 0) {
+      delete room.rounds[room.currentRound].guesses[playerId];
+    }
+    
+    if (room.hostPlayerId === playerId) {
+      const remaining = Object.keys(room.players);
+      room.hostPlayerId = remaining.length > 0 ? remaining[0] : null;
+    }
+    affectedRooms.push(roomCode);
+  }
+  return affectedRooms;
+}
+
 // truth skickas inte till spelarna under rundan, getPublicRound skickar allt förutom truth
 // Servern räknar poäng, inte klienten för att undvika fusk
 // phase hindrar också fusk, går inte att skicka gissningar utanför phase "guessing"
