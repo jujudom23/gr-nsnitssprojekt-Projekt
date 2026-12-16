@@ -2,6 +2,7 @@
 
 import { distance, pointsFor } from "./scoring.js";
 const ROUND_SECONDS = 30;
+const MAX_ROUNDS = 5;
 
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
@@ -181,8 +182,8 @@ Data.prototype.getPublicRoom = function(roomCode) {
 
 Data.prototype.startRound = function(roomCode, staticData) {
   const room = this.getRoom(roomCode);
-  if (room === null) {
-    return null;
+  if (room === null || room.phase === "guessing" || room.rounds.length >= MAX_ROUNDS) {
+    return null; // kontroll för om inget rum finns, rundan är redan igång eller så är spelet över
   }
 
   const dimensions = [...staticData.getDimensions()]; // Kopiera arrayen med dimensioner
@@ -191,7 +192,8 @@ Data.prototype.startRound = function(roomCode, staticData) {
   const yIndex = Math.floor(Math.random() * dimensions.length);
   const yDimensionId = dimensions[yIndex];
 
-  const program = staticData.getRandomScoredProgram();
+  const usedProgramIds = room.rounds.map(r => r.programId); // inga repeats i ett spel
+  const program = staticData.getRandomScoredProgram(usedProgramIds);
 
   const round = {
     roundNumber: room.rounds.length + 1,
@@ -226,7 +228,9 @@ Data.prototype.getPublicRound = function(roomCode) {
     yDimensionId: round.yDimensionId,
     targetType: round.targetType,
     programId: round.programId,
-    endsAt: round.endsAt
+    totalRounds: MAX_ROUNDS,
+    hostPlayerId: room.hostPlayerId,
+    msLeft: Math.max(0, round.endsAt - Date.now())
   };
 }
 
@@ -272,7 +276,9 @@ Data.prototype.revealRound = function(roomCode) {
     programId: round.programId,
     truth: round.truth, 
     guesses: round.guesses,
-    players: room.players
+    players: room.players,
+    totalRounds: MAX_ROUNDS,
+    isLastRound: round.roundNumber >= MAX_ROUNDS
   };
 }
 
@@ -284,6 +290,11 @@ Data.prototype.allPlayersHaveGuessed = function(roomCode) {
   const round = room.rounds[room.currentRound];
   const playerCount = Object.keys(room.players).length;
   return playerCount > 0 && Object.keys(round.guesses).length >= playerCount;
+}
+
+Data.prototype.isPlayerInRoom = function(roomCode, playerId) {
+  const room = this.getRoom(roomCode);
+  return room !== null && typeof room.players[playerId] !== "undefined";
 }
 
 Data.prototype.removePlayer = function(playerId) {
@@ -314,7 +325,4 @@ Data.prototype.removePlayer = function(playerId) {
 // ändrar man gissning skrivs den över, guesses har playeId som nyckel
 // submitGuess returnerar everyoneHasGuessed, socket använder den för att avgöra när facit ska visas
 
-export { Data, ROUND_SECONDS };
-
-
-
+export { Data, ROUND_SECONDS, MAX_ROUNDS };

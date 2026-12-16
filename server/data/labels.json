@@ -1,4 +1,16 @@
 {
+  "roundOf": {
+    "en": "Round {round} of {total}",
+    "sv": "Runda {round} av {total}"
+  },
+  "secondsLeft": {
+    "en": "{seconds} s left",
+    "sv": "{seconds} s kvar"
+  },
+  "leaveGame": {
+    "en": "Leave game",
+    "sv": "Lämna spelet"
+  },
   "appTitle": {
     "en": "TekNat Spectrum",
     "sv": "TekNat Spectrum"
