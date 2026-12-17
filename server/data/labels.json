@@ -35,6 +35,10 @@
     "en": "Join game",
     "sv": "Gå med i spel"
   },
+  "joinRoomPoll": {
+  "en": "Join room",
+  "sv": "Gå med i rum"
+  },
   "question": {
     "en": "Question",
     "sv": "Fråga"
