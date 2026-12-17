@@ -1,22 +1,22 @@
 <template>
   <div>
-    <h2>Rumskod: {{ roomCode }}</h2>
+    <h2>{{ uiLabels.roomCode }} {{ roomCode }}</h2>
 
     <div v-if="!joined">
-      <label for="name">Namn</label><br />
-      <input type="text" id="name" v-model="userName" placeholder="T.ex. Namn" /><br />
+      <label for="name">{{ uiLabels.yourName }}</label><br />
+      <input type="text" id="name" v-model="userName" :placeholder="uiLabels.namePlaceholder" /><br />
       <button v-on:click="joinRoom" :disabled="!userName">
         {{ uiLabels.participateInPoll }}
       </button>
-      <p v-if="error">Rummet {{ roomCode }} finns inte.</p>
+      <p v-if="error">{{uiLabels.roomNotFound?.replace("{roomCode}", roomCode)}} </p>
     </div>
 
     <div v-else>
       <p>
-        You are: <b>{{ userName }}</b>
+        {{uiLabels.youAre}} <b>{{ userName }}</b>
       </p>
-      <p>Waiting for host to start game</p>
-      <p>Participants:</p>
+      <p>{{uiLabels.waitingForHost}}</p>
+      <p>{{uiLabels.participants}}</p>
       <ul>
         <li v-for="p in players" v-bind:key="p.playerId">{{ p.nickname }}</li>
       </ul>

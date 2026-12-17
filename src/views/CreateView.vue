@@ -1,12 +1,12 @@
 <template>
   <div>
-    <h2>Rumskod: {{ roomCode }}</h2>
+    <h2>{{ uiLabels.roomCode }} {{ roomCode }}</h2>
 
     <div v-if="!hostJoined">
-      <label for="hostName">Your name</label><br />
-      <input type="text" id="hostName" v-model="hostName" placeholder="Name" />
+      <label for="hostName">{{ uiLabels.yourName }}</label><br />
+      <input type="text" id="hostName" v-model="hostName" :placeholder="uiLabels.namePlaceholder" />
       <button v-on:click="joinAsPlayer" :disabled="!hostName || !roomCode">
-        Enter as player
+        {{ uiLabels.enterAsPlayer }}
       </button>
     </div>
     <p v-else>
@@ -20,7 +20,7 @@
       </ul>
     </div>
 
-    <button v-if="hostJoined" v-on:click="startRound">Starta spelet</button>
+    <button v-if="hostJoined" v-on:click="startRound">{{uiLabels.startGame}}</button>
   </div>
 </template>
 
