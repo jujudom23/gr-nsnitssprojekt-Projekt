@@ -40,12 +40,12 @@ StaticData.prototype.getProgramName = function (programId, lang) {
 
 //Modifierad för en json fil
 StaticData.prototype.getUILabels = function (lang) {
-  if (!["en", "sv"].some(el => el === lang))
+  if (!["en", "sv"].some(el => el === lang))      //.some kollar om språket finns med, annars används "en" som standard
     lang = "en";
-  const all = loadJSON("labels.json");
-  const labels = {};
-  for (const key in all) {
-    labels[key] = all[key][lang] ?? all[key].en;
+  const all = loadJSON("labels.json");            //sparar json filen som "all"
+  const labels = {};                              //tomt objekt vi sedan fyller med det valda språket
+  for (const key in all) {                   
+    labels[key] = all[key][lang] ?? all[key].en;  //kopplar labeln med motsvarande text, ?? ger engelska ifall undefined 
   }
   return labels;
 }
