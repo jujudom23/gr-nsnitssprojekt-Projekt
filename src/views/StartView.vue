@@ -30,16 +30,21 @@
   <router-link v-bind:to="'/lobby/' + newPollId">
     {{ uiLabels.participatePoll }}
   </router-link>
+  <ComparePanel /><!--Tillfällig-->
 </template>
 
 <script>
 import ResponsiveNav from '@/components/ResponsiveNav.vue';
+import ProgramCard from "@/components/ProgramCard.vue";//Tillfällig
+import ComparePanel from "@/components/ComparePanel.vue"; //Tillfällig
 import { socket } from '../socket.js';
 
 export default {
   name: 'StartView',
   components: {
-    ResponsiveNav
+    ResponsiveNav,
+    ProgramCard, //Tillfällig
+    ComparePanel //Tillfällig
   },
   data: function () {
     return {
