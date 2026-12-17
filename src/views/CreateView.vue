@@ -14,7 +14,7 @@
     </p>
 
     <div id="participants">
-      <h3>Participants</h3>
+      <h3>{{ uiLabels.participants }}</h3>
       <ul>
         <li v-for="p in players" v-bind:key="p.playerId">{{ p.nickname }}</li>
       </ul>
