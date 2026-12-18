@@ -27,7 +27,6 @@
     {{ uiLabels.participatePoll }}
   </router-link>
   <ComparePanel /><!--Tillfällig-->
-</template>
 
   <main class="start">
     <h1>{{ uiLabels["sales-pitch"] }}</h1>
