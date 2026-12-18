@@ -27,13 +27,17 @@
     "en": "Invite players with this code:",
     "sv": "Bjud in spelare med den här koden:"
   },
-  "createPoll": {
+  "createGame": {
     "en": "Create game",
     "sv": "Skapa spel"
   },
-  "participatePoll": {
+  "participateInGame": {
     "en": "Join game",
     "sv": "Gå med i spel"
+  },
+  "joinRoom": {
+  "en": "Join room",
+  "sv": "Gå med i rum"
   },
   "question": {
     "en": "Question",
@@ -55,10 +59,10 @@
     "en": "Join room",
     "sv": "Gå med i rummet"
   },
-  "enterPollID": {
+  "enterGameID": {
     "en": "Enter room code",
     "sv": "Ange rumskod"
-  },
+  
   "roomCode": {
     "en": "Room code",
     "sv": "Rumskod"
