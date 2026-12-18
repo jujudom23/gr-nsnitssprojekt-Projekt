@@ -32,7 +32,7 @@
 
     <div v-if="showJoin" class="join-box">
       <input type="text" v-model="newGameId" :placeholder="uiLabels.enterGameID">
-      <router-link v-bind:to="'/lobby/' + newPollId" class="big-button">
+      <router-link v-bind:to="'/lobby/' + newGameId" class="big-button">
         {{ uiLabels.joinRoom }}
       </router-link>
     </div>

@@ -59,10 +59,10 @@
     "en": "Join room",
     "sv": "Gå med i rummet"
   },
-  "enterPollID": {
+  "enterGameID": {
     "en": "Enter room code",
     "sv": "Ange rumskod"
-  },
+  
   "roomCode": {
     "en": "Room code",
     "sv": "Rumskod"
