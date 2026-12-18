@@ -23,17 +23,17 @@
     <h2>{{ uiLabels.subHeading }}</h2>
 
     <router-link to="/create/" class="big-button"> 
-      {{ uiLabels.createPoll }}
+      {{ uiLabels.createGame }}
     </router-link>
 
     <button class="big-button" v-on:click="showJoin = !showJoin">
-      {{ uiLabels.participatePoll }}
+      {{ uiLabels.participateInGame }}
     </button>
 
     <div v-if="showJoin" class="join-box">
-      <input type="text" v-model="newPollId" :placeholder="uiLabels.enterPollID">
+      <input type="text" v-model="newGameId" :placeholder="uiLabels.enterGameID">
       <router-link v-bind:to="'/lobby/' + newPollId" class="big-button">
-        {{ uiLabels.joinRoomPoll }}
+        {{ uiLabels.joinRoom }}
       </router-link>
     </div>
   </main>
@@ -51,7 +51,7 @@ export default {
   data: function () {
     return {
       uiLabels: {},
-      newPollId: "",
+      newGameId: "",
       lang: localStorage.getItem("lang") || "en",
       hideNav: true,
       showJoin: false
