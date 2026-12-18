@@ -31,6 +31,11 @@
     "en": "Create game",
     "sv": "Skapa spel"
   },
+  "programCard": {
+    "en": "Card",
+    "sv": "Hejsan"
+  },
+  "participatePoll": {
   "participateInGame": {
     "en": "Join game",
     "sv": "Gå med i spel"
@@ -84,8 +89,8 @@
     "sv": "Gå med som spelare"
   },
   "youAre": {
-    "en": "You are",
-    "sv": "Du är"
+    "en": "You are:",
+    "sv": "Du är:"
   },
   "participants": {
     "en": "Players",
