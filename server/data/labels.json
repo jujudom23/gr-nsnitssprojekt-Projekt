@@ -1,4 +1,16 @@
 {
+  "roundOf": {
+    "en": "Round {round} of {total}",
+    "sv": "Runda {round} av {total}"
+  },
+  "secondsLeft": {
+    "en": "{seconds} s left",
+    "sv": "{seconds} s kvar"
+  },
+  "leaveGame": {
+    "en": "Leave game",
+    "sv": "Lämna spelet"
+  },
   "appTitle": {
     "en": "TekNat Spectrum",
     "sv": "TekNat Spectrum"
@@ -15,7 +27,7 @@
     "en": "Invite players with this code:",
     "sv": "Bjud in spelare med den här koden:"
   },
-  "createPoll": {
+  "createGame": {
     "en": "Create game",
     "sv": "Skapa spel"
   },
@@ -24,8 +36,13 @@
     "sv": "Hejsan"
   },
   "participatePoll": {
+  "participateInGame": {
     "en": "Join game",
     "sv": "Gå med i spel"
+  },
+  "joinRoom": {
+  "en": "Join room",
+  "sv": "Gå med i rum"
   },
   "question": {
     "en": "Question",
@@ -47,7 +64,7 @@
     "en": "Join room",
     "sv": "Gå med i rummet"
   },
-  "enterPollID": {
+  "enterGameID": {
     "en": "Enter room code",
     "sv": "Ange rumskod"
   },

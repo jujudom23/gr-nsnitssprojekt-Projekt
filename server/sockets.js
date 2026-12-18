@@ -10,6 +10,18 @@ function endRound(io, data, roomCode) {
   }
 }
 
+// tar bort spelare från varje rum hen är i samt berättar för de andra spelarna
+function handlePlayerLeft(io, socket, data) {
+  const roomCodes = data.removePlayer(socket.id);
+  for (const roomCode of roomCodes) {
+    socket.leave(roomCode);
+    io.to(roomCode).emit('roomUpdate', data.getPublicRoom(roomCode));
+    if (data.allPlayersHaveGuessed(roomCode)) {
+      endRound(io, data, roomCode);
+    }
+  }
+}
+
 function sockets(io, socket, data, staticData) {
   
   socket.on('getUILabels', function(lang) {
@@ -86,7 +98,10 @@ function sockets(io, socket, data, staticData) {
     if (room === null || room.hostPlayerId !== socket.id) {
       return;
     }
-    data.startRound(roomCode, staticData);
+    const round = data.startRound(roomCode, staticData);
+    if (round === null) {
+      return;
+    }
     clearTimeout(roundTimers[roomCode]);
     roundTimers[roomCode] = setTimeout(function () {
       endRound(io, data, roomCode);
@@ -97,6 +112,10 @@ function sockets(io, socket, data, staticData) {
     
 
   socket.on('getRound', function (roomCode) {
+    if (!data.isPlayerInRoom(roomCode, socket.id)) {
+      socket.emit('roomError', { error: 'notInRoom'}); 
+      return;
+    }
     const round = publicRoundWithNames(roomCode);
     if (round !== null) {
       socket.emit('roundStarted', round);
@@ -114,15 +133,12 @@ function sockets(io, socket, data, staticData) {
     }
   });
 
+  socket.on('leaveRoom', function () {
+    handlePlayerLeft(io, socket, data);
+  });
 
   socket.on('disconnect', function () {
-    const roomCodes = data.removePlayer(socket.id);
-    for (const roomCode of roomCodes) {
-      io.to(roomCode).emit('roomUpdate', data.getPublicRoom(roomCode));
-      if (data.allPlayersHaveGuessed(roomCode)) {
-        endRound(io, data, roomCode);
-      }
-    }
+    handlePlayerLeft(io, socket, data);
   });
 
 }
