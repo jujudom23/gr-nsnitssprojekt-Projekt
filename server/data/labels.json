@@ -35,7 +35,6 @@
     "en": "Card",
     "sv": "Hejsan"
   },
-  "participatePoll": {
   "participateInGame": {
     "en": "Join game",
     "sv": "Gå med i spel"
@@ -212,4 +211,5 @@
     "en": "Lots of sustainability",
     "sv": "Mycket hållbarhet"
   }
-}
+
+}  
