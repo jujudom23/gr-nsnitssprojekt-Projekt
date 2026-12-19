@@ -26,10 +26,9 @@
   <router-link v-bind:to="'/lobby/' + newPollId">
     {{ uiLabels.participatePoll }}
   </router-link>
-  <ComparePanel /><!--Tillfällig-->
 
   <main class="start">
-    <h1>{{ uiLabels["sales-pitch"] }}</h1>
+    <h1>{{ uiLabels.salesPitch }}</h1>
     <h2>{{ uiLabels.subHeading }}</h2>
 
     <router-link to="/create/" class="big-button"> 
@@ -47,6 +46,8 @@
       </router-link>
     </div>
   </main>
+
+    <ComparePanel /><!--Tillfällig-->
 </template> 
 
 <script>
