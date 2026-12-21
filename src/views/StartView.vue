@@ -22,7 +22,7 @@
     </a>
     <a href="">FAQ</a>
   </ResponsiveNav>
-  <h1>{{ uiLabels["sales-pitch"] }}</h1>
+  <h1>{{ uiLabels["salesPitch"] }}</h1>
   <h2>{{ uiLabels.subHeading }}</h2>
   <label>
     {{ uiLabels.enterPollID }}:
@@ -31,11 +31,8 @@
   <router-link v-bind:to="'/lobby/' + newPollId">
     {{ uiLabels.participatePoll }}
   </router-link>
-  <ComparePanel /><!--Tillfällig-->
 
-  <main>
-    
-  </main>
+  <ComparePanel /><!--Tillfällig-->
 </template>
 
 <script>
