@@ -17,15 +17,6 @@
     </a>
     <a href="">FAQ</a>
   </ResponsiveNav>
-  <h1>{{ uiLabels["sales-pitch"] }}</h1>
-  <h2>{{ uiLabels.subHeading }}</h2>
-  <label>
-    {{uiLabels.enterPollID}}: 
-    <input type="text" v-model="newPollId">
-  </label>
-  <router-link v-bind:to="'/lobby/' + newPollId">
-    {{ uiLabels.participatePoll }}
-  </router-link>
 
   <main class="start">
     <h1>{{ uiLabels.salesPitch }}</h1>
@@ -46,13 +37,11 @@
       </router-link>
     </div>
   </main>
-
-    <ComparePanel /><!--Tillfällig-->
+<comparePanel/>
 </template> 
 
 <script>
 import ResponsiveNav from '@/components/ResponsiveNav.vue';
-import ProgramCard from "@/components/ProgramCard.vue";//Tillfällig
 import ComparePanel from "@/components/ComparePanel.vue"; //Tillfällig
 import { socket } from '../socket.js';
 
@@ -60,7 +49,6 @@ export default {
   name: 'StartView',
   components: {
     ResponsiveNav,
-    ProgramCard, //Tillfällig
     ComparePanel //Tillfällig
   },
   data: function () {

@@ -1,7 +1,7 @@
 <template>
   <div class="program-card">
     <h3>{{ name }}</h3>
-    <img src="/img/comingSoon.jpeg">
+    <img src="/img/comingSoon.jpeg" />
     <ul>
       <li v-for="s in subjects" :key="s.label">
         <span class="label">{{ s.label }}</span>
@@ -51,7 +51,7 @@ export default {
   border-radius: 8px;
   padding: 1rem;
   width: 100%;
-  max-width: 20rem;
+  max-width: 30rem;
 }
 
 ul {
@@ -89,6 +89,14 @@ li {
   background: #dc2626;
 }
 
+h3 {
+  height: 3rem;
+  padding: 0.3rem;
+  margin: 0 0 1rem;
+  display: flex;
+  align-items: center;
+}
+
 .percent {
   text-align: right;
 }
@@ -98,6 +106,6 @@ img {
   height: 250px;
   object-fit: cover;
   object-position: center bottom;
+  margin-bottom: 1rem;
 }
-
 </style>
