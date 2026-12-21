@@ -12,43 +12,28 @@
     <button v-on:click="switchLanguage">
       {{ uiLabels.changeLanguage }}
     </button>
+
+    <router-link to="/game/">
+      {{ uiLabels.playGame }}
+    </router-link>
+
     <a href="">
       {{ uiLabels.about }}
     </a>
     <a href="">FAQ</a>
   </ResponsiveNav>
-  <h1>{{ uiLabels["sales-pitch"] }}</h1>
+  <h1>{{ uiLabels["salesPitch"] }}</h1>
   <h2>{{ uiLabels.subHeading }}</h2>
   <label>
-    {{uiLabels.enterPollID}}: 
+    {{ uiLabels.enterPollID }}:
     <input type="text" v-model="newPollId">
   </label>
   <router-link v-bind:to="'/lobby/' + newPollId">
     {{ uiLabels.participatePoll }}
   </router-link>
 
-  <main class="start">
-    <h1>{{ uiLabels.salesPitch }}</h1>
-    <h2>{{ uiLabels.subHeading }}</h2>
-
-    <router-link to="/create/" class="big-button"> 
-      {{ uiLabels.createGame }}
-    </router-link>
-
-    <button class="big-button" v-on:click="showJoin = !showJoin">
-      {{ uiLabels.participateInGame }}
-    </button>
-
-    <div v-if="showJoin" class="join-box">
-      <input type="text" v-model="newGameId" :placeholder="uiLabels.enterGameID">
-      <router-link v-bind:to="'/lobby/' + newGameId" class="big-button">
-        {{ uiLabels.joinRoom }}
-      </router-link>
-    </div>
-  </main>
-
-    <ComparePanel /><!--Tillfällig-->
-</template> 
+  <ComparePanel /><!--Tillfällig-->
+</template>
 
 <script>
 import ResponsiveNav from '@/components/ResponsiveNav.vue';
@@ -132,7 +117,8 @@ header {
 .start {
   max-width: 400px;
   margin: 3rem auto;
-  padding: 0 1rem;  /*rem anpassar sig efter visningsinställningar till skillnad från px*/
+  padding: 0 1rem;
+  /*rem anpassar sig efter visningsinställningar till skillnad från px*/
   display: flex;
   flex-direction: column;
   gap: 1rem;
