@@ -31,6 +31,10 @@
     "en": "Create game",
     "sv": "Skapa spel"
   },
+  "playGame": {
+    "en": "Play game",
+    "sv": "Spela spel"
+  },
   "programCard": {
     "en": "Card",
     "sv": "Hejsan"
@@ -86,6 +90,10 @@
   "enterAsPlayer": {
     "en": "Enter as player",
     "sv": "Gå med som spelare"
+  },
+  "goBack": {
+  "en": "Go back",
+  "sv": "Gå tillbaka"
   },
   "youAre": {
     "en": "You are:",
