@@ -22,31 +22,40 @@
     </a>
     <a href="">FAQ</a>
   </ResponsiveNav>
-  <h1>{{ uiLabels["salesPitch"] }}</h1>
-  <h2>{{ uiLabels.subHeading }}</h2>
-  <label>
-    {{ uiLabels.enterPollID }}:
-    <input type="text" v-model="newPollId">
-  </label>
-  <router-link v-bind:to="'/lobby/' + newPollId">
-    {{ uiLabels.participatePoll }}
-  </router-link>
 
-  <ComparePanel /><!--Tillfällig-->
+  <main class="start">
+    <h1>{{ uiLabels.salesPitch }}</h1>
+    <h2>{{ uiLabels.subHeading }}</h2>
+
+    <router-link to="/create/" class="big-button"> 
+      {{ uiLabels.createGame }}
+    </router-link>
+
+    <button class="big-button" v-on:click="showJoin = !showJoin">
+      {{ uiLabels.participateInGame }}
+    </button>
+
+    <div v-if="showJoin" class="join-box">
+      <input type="text" v-model="newGameId" :placeholder="uiLabels.enterGameID">
+      <router-link v-bind:to="'/lobby/' + newGameId" class="big-button">
+        {{ uiLabels.joinRoom }}
+      </router-link>
+    </div>
+  </main>
+<ComparePanel :lang="lang" :ui-labels="uiLabels" /> <!-- Tillfällig-->
+
 </template>
 
 <script>
 import ResponsiveNav from '@/components/ResponsiveNav.vue';
-import ProgramCard from "@/components/ProgramCard.vue";//Tillfällig
-import ComparePanel from "@/components/ComparePanel.vue"; //Tillfällig
+import ComparePanel from "@/components/ComparePanel.vue";
 import { socket } from '../socket.js';
 
 export default {
   name: 'StartView',
   components: {
     ResponsiveNav,
-    ProgramCard, //Tillfällig
-    ComparePanel //Tillfällig
+    ComparePanel
   },
   data: function () {
     return {

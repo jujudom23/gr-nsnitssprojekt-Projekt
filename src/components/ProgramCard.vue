@@ -1,10 +1,10 @@
 <template>
   <div class="program-card">
     <h3>{{ name }}</h3>
-    <img src="/img/comingSoon.jpeg">
+    <img src="/img/comingSoon.jpeg" />
     <ul>
       <li v-for="s in subjects" :key="s.label">
-        <span class="label">{{ s.label }}</span>
+        <span class="label">{{ subjectLabel(s.label) }}</span>
         <div class="bar">
           <div class="fill" :style="{ width: basePercent(s) + '%' }"></div>
           <div class="fill extra" :style="{ width: extraPercent(s) + '%' }"></div>
@@ -23,8 +23,12 @@ export default {
     name: { type: String, default: "" },
     subjects: { type: Array, default: () => [] },
     compareTo: { type: Array, default: () => [] },
+    uiLabels: { type: Object, default: () => ({}) },
   },
   methods: {
+    subjectLabel(id) {
+      return this.uiLabels[id] || id;
+    },
     otherPercent(s) {
       const other = this.compareTo.find((x) => x.label === s.label);
       return other ? other.percent : null;
@@ -51,7 +55,7 @@ export default {
   border-radius: 8px;
   padding: 1rem;
   width: 100%;
-  max-width: 20rem;
+  max-width: 30rem;
 }
 
 ul {
@@ -89,6 +93,14 @@ li {
   background: #dc2626;
 }
 
+h3 {
+  height: 3rem;
+  padding: 0.3rem;
+  margin: 0 0 1rem;
+  display: flex;
+  align-items: center;
+}
+
 .percent {
   text-align: right;
 }
@@ -98,6 +110,6 @@ img {
   height: 250px;
   object-fit: cover;
   object-position: center bottom;
+  margin-bottom: 1rem;
 }
-
 </style>
