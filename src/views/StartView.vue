@@ -42,19 +42,8 @@
       </router-link>
     </div>
   </main>
-<ComparePanel :lang="lang" :ui-labels="uiLabels" />
-</template> 
-  <h1>{{ uiLabels["salesPitch"] }}</h1>
-  <h2>{{ uiLabels.subHeading }}</h2>
-  <label>
-    {{ uiLabels.enterPollID }}:
-    <input type="text" v-model="newPollId">
-  </label>
-  <router-link v-bind:to="'/lobby/' + newPollId">
-    {{ uiLabels.participatePoll }}
-  </router-link>
+<ComparePanel :lang="lang" :ui-labels="uiLabels" /> <!-- Tillfällig-->
 
-  <ComparePanel /><!--Tillfällig-->
 </template>
 
 <script>
