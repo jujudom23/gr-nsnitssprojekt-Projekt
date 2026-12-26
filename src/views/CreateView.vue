@@ -10,7 +10,7 @@
       </button>
     </div>
     <p v-else>
-      {{ uiLabels.youAre }}: <b>{{ hostName }}</b>
+      {{ uiLabels.youAre }} <b>{{ hostName }}</b>
     </p>
 
     <div id="participants">

@@ -1,26 +1,36 @@
 <template>
   <section class="compare">
-    <h1>Jämför utbildningar</h1>
+    <h1>{{uiLabels.compareTitle}}</h1>
 
     <div class="columns">
       <div class="column">
-        <ProgramCard :name="programA.name.sv" :subjects="subjectsA" />
+        <ProgramCard
+          :name="programA.name[lang]"
+          :subjects="subjectsA"
+          :ui-labels="uiLabels"
+        />
         <select id="program-a" v-model="selectedA" class="button">
           <option v-for="(program, code) in allPrograms" :key="code" :value="code">
-            {{ program.name.sv }}
+            {{ program.name[lang] }}
           </option>
         </select>
       </div>
 
       <div class="column">
         <ProgramCard
-          :name="programB.name.sv"
+          :name="programB.name[lang]"
           :subjects="subjectsB"
           :compare-to="subjectsA"
+          :ui-labels="uiLabels"
         />
         <select id="program-b" v-model="selectedB" class="button">
-          <option v-for="(program, code) in allPrograms" :key="code" :value="code" class="buttonText">
-            {{ program.name.sv }}
+          <option
+            v-for="(program, code) in allPrograms"
+            :key="code"
+            :value="code"
+            class="buttonText"
+          >
+            {{ program.name[lang] }}
           </option>
         </select>
       </div>
@@ -42,6 +52,16 @@ function toSubjects(program) {
 export default {
   name: "ComparePanel",
   components: { ProgramCard },
+  props: {
+    lang: {
+      type: String,
+      required: true,
+    },
+    uiLabels: {
+      type: Object,
+      required: true,
+    },
+  },
 
   data() {
     return {
@@ -97,5 +117,4 @@ export default {
   border-radius: 8px;
   cursor: pointer;
 }
-
 </style>

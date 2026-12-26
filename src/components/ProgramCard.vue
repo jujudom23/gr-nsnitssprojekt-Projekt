@@ -4,7 +4,7 @@
     <img src="/img/comingSoon.jpeg" />
     <ul>
       <li v-for="s in subjects" :key="s.label">
-        <span class="label">{{ s.label }}</span>
+        <span class="label">{{ subjectLabel(s.label) }}</span>
         <div class="bar">
           <div class="fill" :style="{ width: basePercent(s) + '%' }"></div>
           <div class="fill extra" :style="{ width: extraPercent(s) + '%' }"></div>
@@ -23,8 +23,12 @@ export default {
     name: { type: String, default: "" },
     subjects: { type: Array, default: () => [] },
     compareTo: { type: Array, default: () => [] },
+    uiLabels: { type: Object, default: () => ({}) },
   },
   methods: {
+    subjectLabel(id) {
+      return this.uiLabels[id] || id;
+    },
     otherPercent(s) {
       const other = this.compareTo.find((x) => x.label === s.label);
       return other ? other.percent : null;

@@ -210,6 +210,29 @@
   "dim_sustainability_high": {
     "en": "Lots of sustainability",
     "sv": "Mycket hållbarhet"
+  },
+  "compareTitle": {
+    "en": "Compare programs",
+    "sv": "Jämför program"
+  },
+  "theory_practice": {
+    "en": "Theoretical",
+    "sv": "Teoretiskt"
+  },
+  "nature_technology": {
+    "en": "Bio & nature",
+    "sv": "Biologi & natur"
+  },
+  "math": {
+    "en": "Mathematics",
+    "sv": "Mattematik"
+  },
+  "programming": {
+    "en": "Programming",
+    "sv": "Programmering"
+  },
+  "sustainability": {
+    "en": "Sustainability",
+    "sv": "Hållbarhet"
   }
-
 }  

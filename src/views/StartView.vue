@@ -37,19 +37,19 @@
       </router-link>
     </div>
   </main>
-<comparePanel/>
+<ComparePanel :lang="lang" :ui-labels="uiLabels" />
 </template> 
 
 <script>
 import ResponsiveNav from '@/components/ResponsiveNav.vue';
-import ComparePanel from "@/components/ComparePanel.vue"; //Tillfällig
+import ComparePanel from "@/components/ComparePanel.vue";
 import { socket } from '../socket.js';
 
 export default {
   name: 'StartView',
   components: {
     ResponsiveNav,
-    ComparePanel //Tillfällig
+    ComparePanel
   },
   data: function () {
     return {
